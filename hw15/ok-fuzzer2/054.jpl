@@ -1,6 +1,5 @@
 fn a(b : int, c[d] : void[]) : void {
   let e = (((- 11.57) != 8.68) || true)
-  return (if e then a((- d), c) else a(d, c))
   return (if (false || true) then a((- 622), c) else a((sum[f : b] f), (if e then c else c)))
 }
 

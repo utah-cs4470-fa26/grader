@@ -24,7 +24,7 @@ show a
 
 fn g(h[i] : void[]) : bool {
   let j = (array[j : d, k : f()] k)
-  return ((! (if (d == 970) then ((a == 76.46) != (array[k : 452, l : c] false)[d, f()]) else i[(if (641 != i) then i else (sum[k : 376] i)), (d + d), d])) || ((! (! true)) || (! false)))
+  let xxx = ((! (if (d == 970) then ((a == 76.46) != (array[k : 452, l : c] false)[d, f()]) else i[(if (641 != i) then i else (sum[k : 376] i)), (d + d), d])) || ((! (! true)) || (! false)))
   let k[l, m, n] = (array[k : (sum[k : (d + 347)] (array[l : f(), m : d] i)[(sum[l : k, m : f(), n : f()] 715), (sum[l : 82] c)])] (array[l : d, m : c] (array[n : 606, o : f(), p : (sum[n : k, o : l, p : i] c)] (396 <= i))))[d][i, (433 % (if (b[(sum[k : i, l : f(), m : 570] m), i] && b[d, (c - 579)]) then (if (! true) then (array[k : i] 746) else (array[k : c] d))[c] else i))]
   let o = c
   assert (array[p : l, q : (f() - (if true then i else o))] g(h))[o, 871], "p"
@@ -37,7 +37,6 @@ let j = 611
 let k = 91.13
 fn l(m : rgba, n[o, p, q] : void[][,,], r : rgba) : float {
   let s[t, u, v] = n
-  return a
   let w[x, y] = b
   let z[A, B, C] = (if true then s else n)
   let D = s

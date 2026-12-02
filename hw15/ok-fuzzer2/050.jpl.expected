@@ -33,7 +33,6 @@ const5: dq 409
 const6: dq 1
 const7: db `non-positive loop bound`, 0
 const8: db `overflow computing array size`, 0
-const9: dq 686
 
 section .text
 c:
@@ -168,12 +167,6 @@ _c:
 		mov [rsp + 8], r10
 		mov r10, [rax + 0]
 		mov [rsp + 0], r10
-	mov rax, [rel const9] ; 686
-	push rax
-	pop rax
-	add rsp, 24 ; Local variables
-	pop rbp
-	ret
 	sub rsp, 8
 	; Moving 8 bytes from rbp - -40 to rsp 
 		mov r10, [rbp - -40 + 0]

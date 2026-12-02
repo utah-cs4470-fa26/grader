@@ -1,9 +1,8 @@
 fn a(b[c, d, e] : rgba[,,]) : int {
   let f[g, h] = (if (! (if (c == c) then (75.22 != (3.08 - (sum[f : c, g : c] 60.04))) else ((sum[f : e, g : e, h : c] 955) > d))) then (if (if (! (61.43 < 20.39)) then ((c == e) && true) else ((384 / d) == (if false then d else e))) then (array[f : 538] (if (c < d) then (array[g : c, h : f] g) else (array[g : f, h : 589] h))) else (if false then (array[f : 109] (array[g : e, h : f] g)) else (array[f : (d / c)] (array[g : f, h : 298] 671))))[397] else (array[f : (- c), g : (array[f : (- e), g : d, h : (- d)] (array[i : g] g))[d, a(b), (- e)][a((if (! true) then (if false then b else b) else b))]] e))
   assert ((! false) || (if (e == h) then false else (if (! ((e >= 835) && true)) then ((array[i : c] true)[g] && (false != (d != e))) else (! (! (d < d)))))), "i"
-  return (- e)
   assert true, "i"
-  return a((array[i : e, j : a(b), k : g] rgba {b[(e / 530), (sum[l : k] k), i].r, (sum[l : (sum[l : (i + e), m : e, n : 982] e), m : e] (- 33.33)), (sum[l : (- e), m : (sum[l : (- h), m : a(b)] a(b)), n : c] (- 46.93)), (array[l : (sum[l : k, m : j, n : j] m), m : k, n : (sum[l : e, m : d, n : i] c)] 1.44)[g, h, c]}))
+  let xxx = a((array[i : e, j : a(b), k : g] rgba {b[(e / 530), (sum[l : k] k), i].r, (sum[l : (sum[l : (i + e), m : e, n : 982] e), m : e] (- 33.33)), (sum[l : (- e), m : (sum[l : (- h), m : a(b)] a(b)), n : c] (- 46.93)), (array[l : (sum[l : k, m : j, n : j] m), m : k, n : (sum[l : e, m : d, n : i] c)] 1.44)[g, h, c]}))
   return 908
 }
 

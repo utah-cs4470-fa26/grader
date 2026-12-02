@@ -586,7 +586,7 @@ _jpl_main:
 	; array left on stack
 	; Tensor contraction detected
 	;   Nodes = i, k, j 
-	;   Edges = (j, k), (i, j), (i, k) 
+	;   Edges = (i, k), (j, k), (i, j) 
 	;   Order = i, j, k 
 	; Allocating 8 bytes for the pointer
 	sub rsp, 8

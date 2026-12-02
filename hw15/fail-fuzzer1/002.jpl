@@ -50,7 +50,6 @@ fn E(F : void, G[H, I] : int[,], J : void) : float {
   let K[L] = b
   let M[N, O] = (if (n() < 22.46) then (if (if m then (array[M : t] (p >= p))[561] else (if (E(J, a, F) > (sum[M : x] 98.61)) then ((if true then 53.34 else n()) <= d().b) else (m && (n() != n())))) then (array[M : I, N : k] o) else (array[M : q, N : v] (if r[853] then o else (array[O : k] o)[u]))) else (array[M : q, N : u] (array[O : i, P : g] (if (false == m) then (array[Q : h, R : h] d()) else o)))[(if (! (d().b > x)) then H else A), x])
   let P = t
-  return (- (if (if (! m) then (array[Q : t, R : q, S : h] m) else (array[Q : i, R : i, S : l] true))[p, 534, P] then d() else d()).r)
   let Q = F
   return E((if false then (array[R : (L / g), S : 846, T : O] Q) else [(array[R : v, S : p, T : c] Q)][z])[194, t, g], (array[R : I, S : q] z), J)
 }

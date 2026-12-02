@@ -27,19 +27,18 @@ section .data
 const0: dq 629
 const1: db `non-positive loop bound`, 0
 const2: dq 0
-const3: dq 607
-const4: dq 351
-const5: db `divide by zero`, 0
-const6: db `overflow computing array size`, 0
-const7: dq 614
-const8: db `negative array index`, 0
-const9: db `index too large`, 0
-const10: dq 280
-const11: dq 1
-const12: db `h`, 0
-const13: dq 663
-const14: dq 95.93
-const15: db `(FloatType)`, 0
+const3: dq 351
+const4: db `divide by zero`, 0
+const5: db `overflow computing array size`, 0
+const6: dq 614
+const7: db `negative array index`, 0
+const8: db `index too large`, 0
+const9: dq 280
+const10: dq 1
+const11: db `h`, 0
+const12: dq 663
+const13: dq 95.93
+const14: db `(FloatType)`, 0
 
 section .text
 a:
@@ -143,81 +142,6 @@ _a:
 	; Free all loop bounds
 	add rsp, 8
 	; sum left on stack
-	; Allocating 8 bytes for the sum
-	sub rsp, 8
-	; Computing bound for 'h'
-	mov rax, [rel const2] ; False
-	push rax
-	pop rax
-	cmp rax, 0
-	je .jump6
-	sub rsp, 8
-	; Moving 8 bytes from rbp - -16 to rsp 
-		mov r10, [rbp - -16 + 0]
-		mov [rsp + 0], r10
-	jmp .jump7
-.jump6:
-	sub rsp, 8
-	; Moving 8 bytes from rbp - -16 to rsp 
-		mov r10, [rbp - -16 + 0]
-		mov [rsp + 0], r10
-.jump7:
-	mov rax, [rsp]
-	cmp rax, 0
-	jg .jump8
-	lea rdi, [rel const1] ; 'non-positive loop bound'
-	call _fail_assertion
-.jump8:
-	; Computing bound for 'g'
-	mov rax, [rel const3] ; 607
-	push rax
-	mov rax, [rsp]
-	cmp rax, 0
-	jg .jump9
-	sub rsp, 8 ; Add alignment
-	lea rdi, [rel const1] ; 'non-positive loop bound'
-	call _fail_assertion
-	add rsp, 8 ; Remove alignment
-.jump9:
-	; Initialize sum to 0
-	mov rax, 0
-	mov [rsp + 16], rax ; Move to pre-allocated space
-	; Initialize 'h' to 0
-	mov rax, 0
-	push rax
-	; Initialize 'g' to 0
-	mov rax, 0
-	push rax
-.jump10: ; Begin body of loop
-	; Compute loop body
-	sub rsp, 8
-	; Moving 8 bytes from rbp - -16 to rsp 
-		mov r10, [rbp - -16 + 0]
-		mov [rsp + 0], r10
-	pop rax
-	add [rsp + 32], rax ; Add loop body to sum
-	; Increment 'h'
-	add qword [rsp + 8], 1
-	; Compare h to its bound
-	mov rax, [rsp + 8]
-	cmp rax, [rsp + 24]
-	jl .jump10 ; If h < bound, next iter
-	mov qword [rsp + 8], 0 ; h = 0
-	add qword [rsp + 0], 1 ; g++
-	; Compare g to its bound
-	mov rax, [rsp + 0]
-	cmp rax, [rsp + 16]
-	jl .jump10 ; If g < bound, next iter
-	; End body of loop
-	; Free all loop variables
-	add rsp, 16
-	; Free all loop bounds
-	add rsp, 16
-	; sum left on stack
-	pop rax
-	add rsp, 16 ; Local variables
-	pop rbp
-	ret
 	mov rax, [rel const2] ; False
 	push rax
 	pop rax
@@ -225,7 +149,7 @@ _a:
 	push rax
 	pop rax
 	cmp rax, 0
-	je .jump11
+	je .jump6
 	; Allocating 8 bytes for the sum
 	sub rsp, 8
 	; Computing bound for 'h'
@@ -233,26 +157,26 @@ _a:
 	; Moving 8 bytes from rbp - -24 to rsp 
 		mov r10, [rbp - -24 + 0]
 		mov [rsp + 0], r10
-	mov rax, [rel const4] ; 351
+	mov rax, [rel const3] ; 351
 	push rax
 	pop rax
 	pop r10
 	cmp r10, 0
-	jne .jump13
+	jne .jump8
 	sub rsp, 8 ; Add alignment
-	lea rdi, [rel const5] ; 'divide by zero'
+	lea rdi, [rel const4] ; 'divide by zero'
 	call _fail_assertion
 	add rsp, 8 ; Remove alignment
-.jump13:
+.jump8:
 	cqo
 	idiv r10
 	push rax
 	mov rax, [rsp]
 	cmp rax, 0
-	jg .jump14
+	jg .jump9
 	lea rdi, [rel const1] ; 'non-positive loop bound'
 	call _fail_assertion
-.jump14:
+.jump9:
 	; Computing bound for 'g'
 	sub rsp, 8
 	; Moving 8 bytes from rbp - -24 to rsp 
@@ -260,12 +184,12 @@ _a:
 		mov [rsp + 0], r10
 	mov rax, [rsp]
 	cmp rax, 0
-	jg .jump15
+	jg .jump10
 	sub rsp, 8 ; Add alignment
 	lea rdi, [rel const1] ; 'non-positive loop bound'
 	call _fail_assertion
 	add rsp, 8 ; Remove alignment
-.jump15:
+.jump10:
 	; Initialize sum to 0
 	mov rax, 0
 	mov [rsp + 16], rax ; Move to pre-allocated space
@@ -275,7 +199,7 @@ _a:
 	; Initialize 'g' to 0
 	mov rax, 0
 	push rax
-.jump16: ; Begin body of loop
+.jump11: ; Begin body of loop
 	; Compute loop body
 	sub rsp, 8
 	; Moving 8 bytes from rbp - -24 to rsp 
@@ -288,21 +212,21 @@ _a:
 	; Compare h to its bound
 	mov rax, [rsp + 8]
 	cmp rax, [rsp + 24]
-	jl .jump16 ; If h < bound, next iter
+	jl .jump11 ; If h < bound, next iter
 	mov qword [rsp + 8], 0 ; h = 0
 	add qword [rsp + 0], 1 ; g++
 	; Compare g to its bound
 	mov rax, [rsp + 0]
 	cmp rax, [rsp + 16]
-	jl .jump16 ; If g < bound, next iter
+	jl .jump11 ; If g < bound, next iter
 	; End body of loop
 	; Free all loop variables
 	add rsp, 16
 	; Free all loop bounds
 	add rsp, 16
 	; sum left on stack
-	jmp .jump12
-.jump11:
+	jmp .jump7
+.jump6:
 	sub rsp, 8
 	; Moving 8 bytes from rbp - -24 to rsp 
 		mov r10, [rbp - -24 + 0]
@@ -313,7 +237,7 @@ _a:
 	pop rax
 	neg rax
 	push rax
-.jump12:
+.jump7:
 	pop rax
 	add rsp, 16 ; Local variables
 	pop rbp
@@ -346,23 +270,23 @@ _b:
 	push rax
 	mov rax, [rsp]
 	cmp rax, 0
-	jg .jump17
+	jg .jump12
 	lea rdi, [rel const1] ; 'non-positive loop bound'
 	call _fail_assertion
-.jump17:
+.jump12:
 	; Computing total size of heap memory to allocate
 	mov rdi, 16 ; sizeof int[] 
 	imul rdi, [rsp + 0 + 0] ; multiply by b(c, d) 
-	jno .jump18
-	lea rdi, [rel const6] ; 'overflow computing array size'
+	jno .jump13
+	lea rdi, [rel const5] ; 'overflow computing array size'
 	call _fail_assertion
-.jump18:
+.jump13:
 	call _jpl_alloc ; Put pointer to heap space in RAX
 	mov [rsp + 8], rax ; Move to pre-allocated space
 	; Initialize 'f' to 0
 	mov rax, 0
 	push rax
-.jump19: ; Begin body of loop
+.jump14: ; Begin body of loop
 	; Compute loop body
 	; Allocating 8 bytes for the pointer
 	sub rsp, 8
@@ -373,21 +297,21 @@ _b:
 		mov [rsp + 0], r10
 	mov rax, [rsp]
 	cmp rax, 0
-	jg .jump20
+	jg .jump15
 	sub rsp, 8 ; Add alignment
 	lea rdi, [rel const1] ; 'non-positive loop bound'
 	call _fail_assertion
 	add rsp, 8 ; Remove alignment
-.jump20:
+.jump15:
 	; Computing total size of heap memory to allocate
 	mov rdi, 8 ; sizeof int 
 	imul rdi, [rsp + 0 + 0] ; multiply by f 
-	jno .jump21
+	jno .jump16
 	sub rsp, 8 ; Add alignment
-	lea rdi, [rel const6] ; 'overflow computing array size'
+	lea rdi, [rel const5] ; 'overflow computing array size'
 	call _fail_assertion
 	add rsp, 8 ; Remove alignment
-.jump21:
+.jump16:
 	sub rsp, 8 ; Add alignment
 	call _jpl_alloc ; Put pointer to heap space in RAX
 	add rsp, 8 ; Remove alignment
@@ -395,7 +319,7 @@ _b:
 	; Initialize 'g' to 0
 	mov rax, 0
 	push rax
-.jump22: ; Begin body of loop
+.jump17: ; Begin body of loop
 	; Compute loop body
 	sub rsp, 8
 	; Moving 8 bytes from rbp - -32 to rsp 
@@ -417,7 +341,7 @@ _b:
 	; Compare g to its bound
 	mov rax, [rsp + 0]
 	cmp rax, [rsp + 8]
-	jl .jump22 ; If g < bound, next iter
+	jl .jump17 ; If g < bound, next iter
 	; End body of loop
 	; Free all loop variables
 	add rsp, 8
@@ -440,12 +364,12 @@ _b:
 	; Compare f to its bound
 	mov rax, [rsp + 0]
 	cmp rax, [rsp + 8]
-	jl .jump19 ; If f < bound, next iter
+	jl .jump14 ; If f < bound, next iter
 	; End body of loop
 	; Free all loop variables
 	add rsp, 8
 	; array left on stack
-	mov rax, [rel const7] ; 614
+	mov rax, [rel const6] ; 614
 	push rax
 	pop rax
 	neg rax
@@ -455,19 +379,19 @@ _b:
 	push rax
 	mov rax, [rsp + 0]
 	cmp rax, 0
-	jge .jump23
+	jge .jump18
 	sub rsp, 8 ; Add alignment
-	lea rdi, [rel const8] ; 'negative array index'
+	lea rdi, [rel const7] ; 'negative array index'
 	call _fail_assertion
 	add rsp, 8 ; Remove alignment
-.jump23:
+.jump18:
 	cmp rax, [rsp + 8]
-	jl .jump24
+	jl .jump19
 	sub rsp, 8 ; Add alignment
-	lea rdi, [rel const9] ; 'index too large'
+	lea rdi, [rel const8] ; 'index too large'
 	call _fail_assertion
 	add rsp, 8 ; Remove alignment
-.jump24:
+.jump19:
 	mov rax, 0
 	imul rax, [rsp + 8] ; No overflow if indices in bounds
 	add rax, [rsp + 0]
@@ -485,7 +409,7 @@ _b:
 	; Moving 8 bytes from rbp - -32 to rsp 
 		mov r10, [rbp - -32 + 0]
 		mov [rsp + 0], r10
-	mov rax, [rel const10] ; 280
+	mov rax, [rel const9] ; 280
 	push rax
 	pop rax
 	pop r10
@@ -495,8 +419,8 @@ _b:
 	push rax
 	pop rax
 	cmp rax, 0
-	je .jump25
-	mov rax, [rel const11] ; True
+	je .jump20
+	mov rax, [rel const10] ; True
 	push rax
 	mov rax, [rel const2] ; False
 	push rax
@@ -508,35 +432,35 @@ _b:
 	push rax
 	pop rax
 	cmp rax, 0
-	jne .jump27
-	mov rax, [rel const11] ; True
+	jne .jump22
+	mov rax, [rel const10] ; True
 	push rax
 	pop rax
-.jump27:
+.jump22:
 	push rax
-	jmp .jump26
-.jump25:
+	jmp .jump21
+.jump20:
 	mov rax, [rel const2] ; False
 	push rax
-.jump26:
+.jump21:
 	pop rax
 	cmp rax, 0
-	jne .jump28
-	lea rdi, [rel const12] ; 'h'
+	jne .jump23
+	lea rdi, [rel const11] ; 'h'
 	call _fail_assertion
-.jump28:
-	mov rax, [rel const11] ; True
+.jump23:
+	mov rax, [rel const10] ; True
 	push rax
 	pop rax
 	cmp rax, 0
-	je .jump29
-	mov rax, [rel const13] ; 663
+	je .jump24
+	mov rax, [rel const12] ; 663
 	push rax
 	pop rax
 	neg rax
 	push rax
-	jmp .jump30
-.jump29:
+	jmp .jump25
+.jump24:
 	sub rsp, 8
 	; Moving 8 bytes from rbp - -32 to rsp 
 		mov r10, [rbp - -32 + 0]
@@ -544,7 +468,7 @@ _b:
 	pop rax
 	neg rax
 	push rax
-.jump30:
+.jump25:
 	pop rax
 	add rsp, 16 ; Local variables
 	pop rbp
@@ -556,9 +480,9 @@ _jpl_main:
 	mov rbp, rsp
 	push r12
 	mov r12, rbp ; end of jpl_main prelude
-	mov rax, [rel const14] ; 95.93
+	mov rax, [rel const13] ; 95.93
 	push rax
-	lea rdi, [rel const15] ; '(FloatType)'
+	lea rdi, [rel const14] ; '(FloatType)'
 	lea rsi, [rsp]
 	call _show
 	add rsp, 8

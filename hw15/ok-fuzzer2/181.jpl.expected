@@ -31,112 +31,33 @@ const3: db `non-positive loop bound`, 0
 const4: dq 966
 const5: dq 846
 const6: db `overflow computing array size`, 0
-const7: dq 668
-const8: dq 73.22
-const9: dq 72.93
-const10: dq 1
-const11: dq 0
-const12: db `h`, 0
-const13: dq 81.23
+const7: dq 1
+const8: dq 0
+const9: db `h`, 0
+const10: dq 81.23
 
 section .text
 c:
 _c:
 	push rbp
 	mov rbp, rsp
-	; Allocating 8 bytes for the sum
-	sub rsp, 8
-	; Computing bound for 'i'
-	mov rax, [rel const7] ; 668
+	mov rax, [rel const7] ; True
 	push rax
 	pop rax
-	neg rax
-	push rax
-	mov rax, [rsp]
 	cmp rax, 0
-	jg .jump7
-	lea rdi, [rel const3] ; 'non-positive loop bound'
-	call _fail_assertion
+	je .jump7
+	mov rax, [rel const8] ; False
+	push rax
+	pop rax
 .jump7:
-	; Computing bound for 'h'
-	sub rsp, 8
-	; Moving 8 bytes from rbp - -32 to rsp 
-		mov r10, [rbp - -32 + 0]
-		mov [rsp + 0], r10
-	mov rax, [rsp]
+	push rax
+	pop rax
 	cmp rax, 0
-	jg .jump8
-	sub rsp, 8 ; Add alignment
-	lea rdi, [rel const3] ; 'non-positive loop bound'
+	jne .jump8
+	lea rdi, [rel const9] ; 'h'
 	call _fail_assertion
-	add rsp, 8 ; Remove alignment
 .jump8:
-	; Initialize sum to 0
-	mov rax, 0
-	mov [rsp + 16], rax ; Move to pre-allocated space
-	; Initialize 'i' to 0
-	mov rax, 0
-	push rax
-	; Initialize 'h' to 0
-	mov rax, 0
-	push rax
-.jump9: ; Begin body of loop
-	; Compute loop body
-	mov rax, [rel const8] ; 73.22
-	push rax
-	movsd xmm0, [rsp]
-	add rsp, 8
-	addsd xmm0, [rsp + 32] ; Load sum
-	movsd [rsp + 32], xmm0 ; Save sum
-	; Increment 'i'
-	add qword [rsp + 8], 1
-	; Compare i to its bound
-	mov rax, [rsp + 8]
-	cmp rax, [rsp + 24]
-	jl .jump9 ; If i < bound, next iter
-	mov qword [rsp + 8], 0 ; i = 0
-	add qword [rsp + 0], 1 ; h++
-	; Compare h to its bound
-	mov rax, [rsp + 0]
-	cmp rax, [rsp + 16]
-	jl .jump9 ; If h < bound, next iter
-	; End body of loop
-	; Free all loop variables
-	add rsp, 16
-	; Free all loop bounds
-	add rsp, 16
-	; sum left on stack
-	mov rax, [rel const9] ; 72.93
-	push rax
-	movsd xmm0, [rsp]
-	add rsp, 8
-	movsd xmm1, [rsp]
-	add rsp, 8
-	call _fmod
-	sub rsp, 8
-	movsd [rsp], xmm0
-	movsd xmm0, [rsp]
-	add rsp, 8
-	add rsp, 0 ; Local variables
-	pop rbp
-	ret
-	mov rax, [rel const10] ; True
-	push rax
-	pop rax
-	cmp rax, 0
-	je .jump10
-	mov rax, [rel const11] ; False
-	push rax
-	pop rax
-.jump10:
-	push rax
-	pop rax
-	cmp rax, 0
-	jne .jump11
-	lea rdi, [rel const12] ; 'h'
-	call _fail_assertion
-.jump11:
-	mov rax, [rel const13] ; 81.23
+	mov rax, [rel const10] ; 81.23
 	push rax
 	movsd xmm0, [rsp]
 	add rsp, 8
@@ -280,12 +201,12 @@ imul rdi, [rsp + 0 + 0] ; multiply by (sum[a : 966, b : 486] 846)
 	push rax
 	mov rax, [rsp]
 	cmp rax, 0
-	jg .jump12
+	jg .jump9
 	sub rsp, 8 ; Add alignment
 	lea rdi, [rel const3] ; 'non-positive loop bound'
 	call _fail_assertion
 	add rsp, 8 ; Remove alignment
-.jump12:
+.jump9:
 	; Computing bound for 'd'
 	sub rsp, 8
 	; Moving 8 bytes from rbp - 24 to rsp 
@@ -293,22 +214,22 @@ imul rdi, [rsp + 0 + 0] ; multiply by (sum[a : 966, b : 486] 846)
 		mov [rsp + 0], r10
 	mov rax, [rsp]
 	cmp rax, 0
-	jg .jump13
+	jg .jump10
 	lea rdi, [rel const3] ; 'non-positive loop bound'
 	call _fail_assertion
-.jump13:
+.jump10:
 	; Computing total size of heap memory to allocate
 	mov rdi, 8 ; sizeof int 
 	imul rdi, [rsp + 0 + 0] ; multiply by b 
-	jno .jump14
+	jno .jump11
 	lea rdi, [rel const6] ; 'overflow computing array size'
 	call _fail_assertion
-.jump14:
+.jump11:
 	imul rdi, [rsp + 0 + 8] ; multiply by (- (- b)) 
-	jno .jump15
+	jno .jump12
 	lea rdi, [rel const6] ; 'overflow computing array size'
 	call _fail_assertion
-.jump15:
+.jump12:
 	call _jpl_alloc ; Put pointer to heap space in RAX
 	mov [rsp + 16], rax ; Move to pre-allocated space
 	; Initialize 'e' to 0
@@ -317,7 +238,7 @@ imul rdi, [rsp + 0 + 0] ; multiply by (sum[a : 966, b : 486] 846)
 	; Initialize 'd' to 0
 	mov rax, 0
 	push rax
-.jump16: ; Begin body of loop
+.jump13: ; Begin body of loop
 	; Compute loop body
 	sub rsp, 8
 	; Moving 8 bytes from rbp - 56 to rsp 
@@ -341,13 +262,13 @@ imul rdi, [rsp + 0 + 0] ; multiply by (sum[a : 966, b : 486] 846)
 	; Compare e to its bound
 	mov rax, [rsp + 8]
 	cmp rax, [rsp + 24]
-	jl .jump16 ; If e < bound, next iter
+	jl .jump13 ; If e < bound, next iter
 	mov qword [rsp + 8], 0 ; e = 0
 	add qword [rsp + 0], 1 ; d++
 	; Compare d to its bound
 	mov rax, [rsp + 0]
 	cmp rax, [rsp + 16]
-	jl .jump16 ; If d < bound, next iter
+	jl .jump13 ; If d < bound, next iter
 	; End body of loop
 	; Free all loop variables
 	add rsp, 16

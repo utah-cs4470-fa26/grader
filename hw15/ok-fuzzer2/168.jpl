@@ -1,6 +1,6 @@
 fn a(b : float) : float {
   let c[d] = (if (a(51.14) < b) then [false] else (array[c : 539] (true && false)))
-  return a((sum[e : d] (sum[f : e] b)))
+  let xxx = a((sum[e : d] (sum[f : e] b)))
   return [(if true then 49.11 else b)][735]
 }
 

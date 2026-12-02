@@ -14,7 +14,6 @@ fn b(c[d] : void[]) : int[,] {
 
 fn c(d[e] : float[]) : bool[] {
   let f[g] = c(d)
-  return f
   return [f[721], (e == 73)]
 }
 

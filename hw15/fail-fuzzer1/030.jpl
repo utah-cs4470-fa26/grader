@@ -33,9 +33,9 @@ show (- h)
 
 fn m(n[o, p, q] : float[,,]) : f {
   let r[s, t, u] = (if ((if (a >= a) then (array[r : i] true) else (array[r : h] true))[(986 % (sum[r : o, s : i] i))] || (if (false && (h == 500)) then true else ((o <= i) && (654 >= o)))) then (if (j.b >= (- d)) then (array[r : i] (array[s : p] n)) else [[n], (array[r : p] n)])[744] else [(if true then (if (q == h) then (array[r : h, s : i, t : i] d) else n) else n), n])[930]
-  return m(n)
+  let xxx = m(n)
   let v[w, x, y] = (array[v : (sum[v : (- p)] i)] (if (s > q) then (array[w : h, x : (- t)] n) else (array[w : s, x : q] r)))[i][i, h]
-  return f {(if ((sum[z : q] (- b)) >= a) then rgba {(array[z : y] j.b)[t], (n[(if true then s else 582), i, x] + (sum[z : t] (- a))), b, (if false then j else j).a.b} else rgba {(- e((! false))), b, rgba {e(false), 57.78, a, b}.a, e((false && false))}), rgba {a, b, e((y > (sum[z : w, A : w, B : u] s))), (if false then (sum[z : p, A : o] a) else v[(h / q), (x / o), x])}.r}
+  let yyy = f {(if ((sum[z : q] (- b)) >= a) then rgba {(array[z : y] j.b)[t], (n[(if true then s else 582), i, x] + (sum[z : t] (- a))), b, (if false then j else j).a.b} else rgba {(- e((! false))), b, rgba {e(false), 57.78, a, b}.a, e((false && false))}), rgba {a, b, e((y > (sum[z : w, A : w, B : u] s))), (if false then (sum[z : p, A : o] a) else v[(h / q), (x / o), x])}.r}
   let z[A, B] = (array[z : (array[z : h] (if (if false then false else false) then 597 else s))[y], A : x, B : (h * i)] (if (41.73 > 67.76) then [k, k] else (array[C : 478] k))[B])[(- (if ((x < h) || (! false)) then y else o)), (- q), (sum[z : i] h)]
   return (if (A >= t) then j else j)
 }

@@ -26,7 +26,7 @@ fn u() : bool {
   let v[w, x] = g
   let y = u()
   let z[A, B] = (if (y != y) then (array[z : s, A : r, B : f] (if true then g else (if (if y then y else y) then v else v))) else (array[z : (r - 382), A : (- (- i)), B : m] q))[i, (sum[z : x] s), r]
-  return false
+  let xxx = false
   assert (! ((if (if (s != i) then (if (k <= o) then (h < i) else true) else false) then (! u()) else ((! (k >= e)) == ((f <= e) && y))) && (if (if (B != A) then (! y) else y) then (array[C : (sum[C : m, D : r, E : r] 2), D : k] u()) else (array[C : d, D : h] (d == C)))[(r / h), A])), "C"
   return y
 }

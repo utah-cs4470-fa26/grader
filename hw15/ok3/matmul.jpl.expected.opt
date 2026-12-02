@@ -233,7 +233,7 @@ _jpl_main:
 	movsd [rsp], xmm0
 	; Tensor contraction detected
 	;   Nodes = i, j, k 
-	;   Edges = (k, j), (i, k), (i, j) 
+	;   Edges = (i, k), (k, j), (i, j) 
 	;   Order = i, k, j 
 	; Allocating 8 bytes for the pointer
 	sub rsp, 8

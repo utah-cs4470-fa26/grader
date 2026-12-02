@@ -34,9 +34,9 @@ let l[m] = (if ((! ((! false) || (h || (86.15 == 82.25)))) || [false, ((if false
 let n[o, p] = f
 fn q() : bool {
   assert ((sum[r : (- o)] i) >= (- b(j {(o != p), q(), n}.b))), "r"
-  return (! (! false))
+  let xxx = (! (! false))
   let r[s] = (if (q() && (true && q())) then l else (array[r : h] rgba {11.3, (- (if q() then i else 67.5)), i, (sum[s : p, t : m, u : e] 44.09)}.a))
-  return (false || (array[t : (sum[t : h, u : h, v : e] d)] (array[u : p] false))[(sum[t : m, u : (- h), v : (if q() then e else e)] o)][708])
+  let yyy = (false || (array[t : (sum[t : h, u : h, v : e] d)] (array[u : p] false))[(sum[t : m, u : (- h), v : (if q() then e else e)] o)][708])
   let t[u] = l
   return ((r[d].a && true) != (true && (! q())))
 }
@@ -45,7 +45,6 @@ fn r(s[t] : int[], u : j, v[w, x] : j[,]) : int {
   let y = s
   assert (i == b(a {k[d, x], u.c, d[e, e]})), "z"
   let z[A, B, C] = (array[z : s[r((array[z : x, A : h, B : h] y)[(- m), 790, t], u, (array[z : (- w), A : (- 838)] v)[x, d])], A : r((array[z : h] z), u, v), B : x] ((b(u.b) * (if (if (d == p) then (B == z) else true) then i else n[g, e].a)) <= 16.06))
-  return t
   let D[E, F, G] = (array[D : t, E : m, F : c[e, m]] (F != C))
   return (c[(sum[H : F, I : (if (if (q() == q()) then D[C, A, B] else q()) then r(y, (if true then u else u), (array[H : B, I : p] u)) else (h * 425))] x), G] / h)
 }
@@ -55,7 +54,7 @@ print "u"
 
 fn u(v : int, w : float) : float[,,] {
   assert q(), "x"
-  return u(g, (sum[x : e, y : g, z : e] (- (62.65 - i))))
+  let xxx = u(g, (sum[x : e, y : g, z : e] (- (62.65 - i))))
   let x[y, z, A] = (if [((false && q()) && q()), (q() || true), q()][e] then (array[x : (v - 462), y : h] (if q() then u(v, (sum[z : o, A : o, B : 2] w)) else (array[z : (- g), A : v, B : (sum[z : e, A : g] m)] (- 13.5)))) else (array[x : 320, y : (if q() then o else o), z : t] (array[A : x, B : y] u(t, 76.92)))[m, t, 674])[p, h]
   let B[C] = s
   let D = q()

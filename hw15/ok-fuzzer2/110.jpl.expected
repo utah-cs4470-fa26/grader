@@ -123,11 +123,7 @@ _a:
 	add rsp, 16
 	; sum left on stack
 .jump2:
-	movsd xmm0, [rsp]
-	add rsp, 8
-	add rsp, 8 ; Local variables
-	pop rbp
-	ret
+	sub rsp, 8 ; Add alignment
 	sub rsp, 24
 	; Moving 24 bytes from rbp - -16 to rsp 
 		mov r10, [rbp - -16 + 16]
@@ -186,13 +182,9 @@ _a:
 	pop rdi
 	call _a
 	add rsp, 24
+	add rsp, 8 ; Remove alignment
 	sub rsp, 8
 	movsd [rsp], xmm0
-	movsd xmm0, [rsp]
-	add rsp, 8
-	add rsp, 8 ; Local variables
-	pop rbp
-	ret
 	sub rsp, 24
 	; Moving 24 bytes from rbp - -16 to rsp 
 		mov r10, [rbp - -16 + 16]
@@ -262,7 +254,7 @@ _a:
 	movsd [rsp], xmm0
 	movsd xmm0, [rsp]
 	add rsp, 8
-	add rsp, 8 ; Local variables
+	add rsp, 24 ; Local variables
 	pop rbp
 	ret
 

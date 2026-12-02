@@ -3,7 +3,7 @@ fn a(b[c, d] : rgba[,]) : int {
   let e[f, g, h] = true[515]
   let i = (sum[i : (sum[i : h, j : d] (g % (if true then j else (sum[k : (h / j), l : g] (sum[m : j] l))))), j : (sum[i : c] (c % g))] h)
   let j = a(rgba {i.r, (sum[j : (- h)] (sum[k : f, l : c, m : f] 5.0)), (- 11.73), (17.91 + (- 96.6))}.a)
-  return (array[k : (if [true, (43.95 == 88.23), (! true)][[g, d][(d * 434)]] then (- h) else (if true then d else h)), l : (sum[k : a((if (178 < i) then b else b))] f)] 95)[(sum[k : g, l : i, m : 396] d), (sum[k : (d + j)] a((array[l : g] b)[d]))]
+  let xxx = (array[k : (if [true, (43.95 == 88.23), (! true)][[g, d][(d * 434)]] then (- h) else (if true then d else h)), l : (sum[k : a((if (178 < i) then b else b))] f)] 95)[(sum[k : g, l : i, m : 396] d), (sum[k : (d + j)] a((array[l : g] b)[d]))]
   return c
 }
 
@@ -29,7 +29,6 @@ let x[y, z] = (array[x : i] (array[y : j, z : (- j)] (if (v <= e) then (array[A 
 let A = d
 let B = 98.14
 fn C(D : void, E[F] : int[], G[H, I] : int[,]) : void {
-  return D
   let J = g
   let K = ((if false then false else (if ((k > B) == ((h < H) && false)) then true else ((sum[K : w, L : m, M : z] o) == k))) || (! ((true != (F <= z)) && ((- (sum[K : A, L : h] k)) <= 52.29))))
   assert K, "L"

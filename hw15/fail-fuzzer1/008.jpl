@@ -18,14 +18,14 @@ let j = (if ((array[j : c] i)[(if false then i else h)] <= e) then (if false the
 fn k() : int {
   let l[m, n, o] = (if false[(array[l : 866] d)[e]] then b else (if (! (array[l : d] (a < 89.04))[d]) then b else (if (array[l : k(), m : (sum[l : c, m : e, n : e] k()), n : 674] true)[k(), d, c] then (array[l : [e, 150, e][e], m : 201, n : (sum[l : e, m : (if false then c else 205)] h)] (if (a == a) then false else false)) else (if ((- 98) != i) then b else (array[l : h] b)[e]))))
   let p = (if (if (false == g[d]) then (if false then (array[p : o, q : k()] l) else (array[p : c, q : h] l)) else i)[[(h / 388), 444][o], e][(sum[p : d, q : (c % h), r : (sum[p : h] o)] k()), e, (sum[p : (sum[p : n, q : i, r : (array[p : k(), q : n] q)[d, h]] (- q)), q : (array[p : c] i)[o]] (if (if false then (a < 66.01) else (a >= a)) then (p * 732) else m))] then (h + (if g[h] then i else c)) else m)
-  return (sum[q : m] (- (if (array[r : n] (m > m))[n] then p else i)))
+  let xxx = (sum[q : m] (- (if (array[r : n] (m > m))[n] then p else i)))
   let q[r] = [c]
   let s[t, u, v] = (n + c)
   return k()
 }
 
 fn l(m[n, o, p] : bool[,,], q[r, s, t] : rgba[,,]) : float {
-  return (if f {(! (71.84 > 1.78)), rgba {(- j), j, 0.38, (- (- 45.92))}, f {(i >= s), q[k(), o, r], g[e]}.a}.c then 97.37 else (j - l((if (! (! true)) then b else m), q)))
+  let xxx = (if f {(! (71.84 > 1.78)), rgba {(- j), j, 0.38, (- (- 45.92))}, f {(i >= s), q[k(), o, r], g[e]}.a}.c then 97.37 else (j - l((if (! (! true)) then b else m), q)))
   let u[v, w, x] = b
   let y[z, A] = (if true then (array[y : d, z : 476] (if false then (if false then (array[A : d, B : x] k()) else (array[A : x, B : v] i)) else (array[A : s, B : s] d)))[820, r] else (array[y : (array[y : x, z : w, A : c] r)[i, i, ((if true then x else v) * (v % d))]] (array[z : h, A : (- d)] o))[h])
   let B = n

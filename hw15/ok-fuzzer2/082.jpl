@@ -1,7 +1,6 @@
 let a[b, c] = (if (96.14 != 32.95) then (array[a : 853, b : (sum[a : 74] a)] b) else (array[a : (993 * 731), b : (- 480)] b))
 fn d(e[f] : bool[], g[h] : int[]) : bool {
   let i = f
-  return (if d([false], (if false then g else g)) then true else (! false))
   return (! (array[j : h] true)[i])
 }
 

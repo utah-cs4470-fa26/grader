@@ -392,15 +392,6 @@ _b:
 	push rax
 	mov rax, 2
 	push rax
-	mov rax, [rbp - 8] ; Address to write return value into
-	; Moving 16 bytes from rsp to rax 
-		mov r10, [rsp + 8]
-		mov [rax + 8], r10
-		mov r10, [rsp + 0]
-		mov [rax + 0], r10
-	add rsp, 32 ; Local variables
-	pop rbp
-	ret
 	sub rsp, 16
 	lea rdi, [rsp + 0]
 	call _b

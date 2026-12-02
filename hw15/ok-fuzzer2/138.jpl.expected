@@ -44,12 +44,6 @@ b:
 _b:
 	push rbp
 	mov rbp, rsp
-	call _b
-	push rax
-	pop rax
-	add rsp, 0 ; Local variables
-	pop rbp
-	ret
 	; Allocating 8 bytes for the pointer
 	sub rsp, 8
 	; Computing bound for 'c'

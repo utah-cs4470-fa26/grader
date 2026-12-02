@@ -19,9 +19,9 @@ print "i"
 let i[j, k, l] = (array[i : [(if e then [g] else (array[i : c] g))][(array[i : 494, j : c, k : g] 103)[539, (c - (- c)), (array[i : c] c)[(sum[i : d, j : 309] j)]]][c], j : (if (! a) then b else b)[g, (array[i : d, j : 564] d)[g, g]][(sum[i : (sum[i : (c - c), j : (array[i : g, j : c] c)[(if true then g else c), g]] i)] c)], k : d] b)
 fn m(n[o, p, q] : rgba[,,], r[s] : bool[], t[u, v] : void[][,]) : float {
   let w[x] = (array[w : l] rgba {rgba {(if false then (sum[x : g, y : c, z : l] 53.1) else 96.5), (- h()), h(), 84.85}.a, (if (! a) then (array[x : l, y : g, z : (- q)] m(n, r, t)) else (array[x : (- j), y : (sum[x : k, y : p, z : v] x), z : v] (h() * 53.34)))[(array[x : (- j)] (- x))[(v / j)], 380, u], 40.98, ((if true then h() else (- (if true then 82.41 else 64.81))) % (if true then (h() + (sum[x : v, y : d] h())) else h()))})
-  return m(n, (array[y : p] (709 < p)), (array[y : l, z : l] t)[(sum[y : u, z : x] (array[A : v] l)[(a || a)]), o])
+  let xxx = m(n, (array[y : p] (709 < p)), (array[y : l, z : l] t)[(sum[y : u, z : x] (array[A : v] l)[(a || a)]), o])
   let y[z, A, B] = (if false then i else i)
-  return (- (array[C : g] w[A])[(B * u)].b)
+  let yyy = (- (array[C : g] w[A])[(B * u)].b)
   let C[D, E] = b
   return (array[F : j] m((if false then w else (array[G : p, H : s, I : g] w[u])), r, (array[G : g] (if false then t else t))[(B * D)]))[u]
 }

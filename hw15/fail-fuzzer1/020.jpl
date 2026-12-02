@@ -17,7 +17,7 @@ fn m() : float {
   let o = ((if (((m() * m()) == m()) && ((if true then (if true then a else true) else a) || ((if a then m() else 16.26) == 8.7))) then false else a) && ((if d[(sum[o : f, p : (sum[o : j, p : e] f)] j), j, f] then a else true) && (! (g < (- k[e])))))
   let p[q] = i
   let r[s, t, u] = (if o then (array[r : e, s : ((sum[r : l] (- e)) + e), t : g] d)[e, q, (j - c)] else (array[r : c, s : b[(if o then q else (sum[r : 759, s : q, t : c] t))], t : c] (array[u : t, v : q, w : r] ((! false) || (! true))))[i[l], e, (if o then (sum[r : (if (! o) then j else q), s : l, t : g] l) else j)])
-  return (- (if (a || (if a then ((! a) != o) else (n < n))) then (m() - n) else n))
+  let xxx = (- (if (a || (if a then ((! a) != o) else (n < n))) then (m() - n) else n))
   return rgba {(array[v : 988] (array[w : u] m()))[(- (g % s))][518], rgba {57.43, (- (sum[v : q, w : g] m())), 46.12, n}.a, 89.21, (sum[v : c, w : f, x : u] ((if o then (- 7.62) else m()) * (- (sum[y : g, z : l] m()))))}.a
 }
 
@@ -49,7 +49,7 @@ fn q(r : float, s[t] : bool[]) : void {
   assert (if (! (r >= p([(65.48 * m())]))) then (1.7 <= [p((array[y : t] r)), (sum[y : v, z : (j / e), A : w] 41.48), 93.74][87]) else true), "y"
   let y[z] = b
   let A[B] = o
-  return q(92.28, (if a then (array[C : u[x, B, x]] a) else (array[C : e] (C != C))))
+  let xxx = q(92.28, (if a then (array[C : u[x, B, x]] a) else (array[C : e] (C != C))))
   return q((if ((if (r < r) then (f == x) else ((! true) == a)) && (((- r) > 32.26) && a)) then (5.62 / (sum[C : b[B]] 54.59)) else rgba {(sum[C : (- v), D : f, E : c] (sum[F : x, G : g, H : v] 11.11)), r, (7.62 - 32.13), (sum[C : w, D : 349, E : (g % c)] (27.1 * 97.42))}.a), (array[C : (- (if false then j else (if (t != j) then l else e)))] (! (if (! (72.8 > m())) then s[e] else (if s[893] then false else a)))))
 }
 

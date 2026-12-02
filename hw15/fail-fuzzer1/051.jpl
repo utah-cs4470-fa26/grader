@@ -27,7 +27,7 @@ assert ((- (sum[n : h, o : (677 + i)] [l, e()][e()])) == (sum[n : 942] e())), "n
 show (! ((! (((- 57.46) > (sum[n : d, o : i, p : h] 49.53)) == (h < l))) || (! (! ((m - 87.49) >= (- 10.57))))))
 
 fn n(o : void, p : rgba, q : void) : float {
-  return 56.43
+  let xxx = 56.43
   let r[s] = f
   let t = f
   assert ((array[u : (if (m == 87.29) then l else (e() * j)), v : s, w : c] (array[x : j] 16.46))[l, c, d][19] < rgba {n((array[u : l, v : 796] q)[c, i], g[d, d, (- d)], o), (- m), (if (! false) then 65.85 else p.r), p.a}.r), "u"
@@ -39,7 +39,7 @@ write image (array[o : j, p : (- (l - (if (l >= d) then (sum[o : e(), p : 56] (s
 
 fn o(p[q, r, s] : bool[,,]) : void[,,] {
   let t[u, v] = b
-  return (if (! [((sum[w : j, x : d] 78.95) < 30.91), (s != r)][r]) then (array[w : c, x : s, y : l] o(p)[v, w, v]) else o(p))
+  let xxx = (if (! [((sum[w : j, x : d] 78.95) < 30.91), (s != r)][r]) then (array[w : c, x : s, y : l] o(p)[v, w, v]) else o(p))
   let w[x, y] = t
   let z = rgba {4.8, (array[z : y, A : x, B : l] (sum[C : (sum[C : (sum[C : j, D : c] e())] j), D : c] (if (z < A) then (sum[E : e()] 48.96) else (- m))))[d, (r / u), (sum[z : x] (y / x))], a((if (l < l) then (if (if false then true else true) then (array[z : 509] w) else (array[z : h] b)) else (if (! false) then (array[z : e()] w) else (array[z : u] b)))[(if (! true) then (array[z : e(), A : q] r) else (array[z : h, A : x] h))[((- q) - v), 920]], (if (false || false) then (array[z : (array[z : e()] r)[r], A : (- x), B : [530, y][(sum[z : s] z)]] (array[C : r] 65.3)) else (array[z : c, A : (sum[z : i] z), B : (if (v < c) then i else l)] (array[C : z] m))), (if false then (array[z : (array[z : s] q)[q], A : d] e()) else (if ((e() + u) <= h) then (array[z : l, A : 450] l) else (array[z : v, A : d] c)))), (a((if (array[z : q, A : r, B : e()] true)[d, (s * h), h] then w else t), (array[z : s, A : y, B : r] (array[C : z] (sum[D : 768, E : j, F : y] 20.58))), (array[z : h, A : 854, B : d] (array[C : l, D : s] x))[r, (- y), (- v)]) / (((- 79.82) % m) % 71.29))}
   assert (! ((sum[A : e()] (sum[B : s, C : x] (array[D : c] 18.02)[y])) >= z.g)), "A"

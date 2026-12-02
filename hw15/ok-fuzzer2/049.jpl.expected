@@ -27,8 +27,8 @@ section .data
 const0: dq 271
 const1: db `non-positive loop bound`, 0
 const2: dq 46
-const3: dq 1
-const4: dq 0
+const3: dq 0
+const4: dq 1
 const5: dq 153
 const6: db `overflow computing array size`, 0
 const7: dq 837
@@ -93,12 +93,6 @@ _a:
 	; Free all loop bounds
 	add rsp, 8
 	; sum left on stack
-	mov rax, [rel const3] ; True
-	push rax
-	pop rax
-	add rsp, 8 ; Local variables
-	pop rbp
-	ret
 	sub rsp, 8 ; Add alignment
 	call _a
 	add rsp, 8 ; Remove alignment
@@ -106,20 +100,20 @@ _a:
 	pop rax
 	cmp rax, 0
 	je .jump3
-	mov rax, [rel const4] ; False
+	mov rax, [rel const3] ; False
 	push rax
 	pop rax
 	xor rax, 1
 	push rax
 	jmp .jump4
 .jump3:
-	mov rax, [rel const3] ; True
+	mov rax, [rel const4] ; True
 	push rax
 .jump4:
 	pop rax
 	cmp rax, 0
 	jne .jump5
-	mov rax, [rel const4] ; False
+	mov rax, [rel const3] ; False
 	push rax
 	pop rax
 .jump5:

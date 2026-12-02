@@ -23,7 +23,6 @@ fn w(x[y] : float[,,][]) : int[] {
   let z = [(if m then rgba {v, v, (v % v), (- v)} else (if (l <= e) then rgba {b, v, a, a} else rgba {b, a, 72.36, 7.8})), rgba {(89.09 - (if n then b else f)), (- 63.31), q, f}][(if (h >= w(x)[y]) then r else (if false then t else y))].a
   assert false, "A"
   let A[B, C, D] = n[t, y, e]
-  return g
   assert m, "E"
   return w([(if m then (array[E : 52, F : k, G : D] (array[H : G, I : G, J : q] 34.64)) else (array[E : 813, F : p, G : q] l))[p, D, D], (if (B > y) then (array[E : (r / t), F : y, G : l] x[r])[k, r, p] else (array[E : l, F : d, G : (D - h)] (array[H : G, I : C, J : r] z))[D, q, y]), (if (m != true[g[B], l]) then (array[E : t, F : r, G : k] (- v)) else x[r])])
 }

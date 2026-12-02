@@ -3,7 +3,6 @@ write image (array[c : (- b), d : b] rgba {(sum[e : d, f : d] 34.59), (sum[e : b
 
 fn c(d[e, f] : rgba[,], g[h] : void[]) : int {
   let i[j, k] = [(array[i : 634, j : f] g)][275]
-  return c((if (! false) then d else d), g)
   return (627 * f)
 }
 

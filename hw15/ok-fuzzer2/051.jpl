@@ -1,5 +1,4 @@
 fn a() : int {
-  return 967
   assert ((if (841 > 486) then (222 != a()) else (56.94 < 98.52)) && (a() == a())), "b"
   return (sum[b : (- 103)] (- (if true then a() else a())))
 }

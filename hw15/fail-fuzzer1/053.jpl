@@ -32,7 +32,7 @@ let o = i
 let p[q, r] = (if (array[p : j, q : (- 6.68), r : c] false)[i, h, [298, n, o][j.c]] then (array[p : (array[p : m] j)[o].c, q : c, r : (if false then j.c else j.c)] rgba {(sum[s : r, t : c, u : h] a), (sum[s : r] 39.46), (- a), (28.55 + a)}) else (array[p : (if (473 == h) then j.c else (- i)), q : c, r : o] (array[s : m, t : i, u : o] (array[v : p, w : q] false)))[814, c, (- g[i, m].c)])[(- (- (n + (if (0.1 <= 55.16) then h else n)))), ((if (if ((- n) <= n) then b[c] else (if (c >= h) then true else b[m])) then o else (h + m)) % (- n)), 249]
 fn s() : float {
   let t[u] = [38.14, (sum[t : n, u : o] (((if true then s() else 85.7) * (if (o < h) then (a / s()) else (a / a))) % 63.57)), a]
-  return (if ((- a) != s()) then (if true then (array[v : r] j) else [j])[624] else j).b.b
+  let xxx = (if ((- a) != s()) then (if true then (array[v : r] j) else [j])[624] else j).b.b
   let v[w] = t
   let x = ((! (u != 277)) == true)
   assert (w == 118), "y"

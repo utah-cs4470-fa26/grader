@@ -10,7 +10,6 @@ fn c(d : rgba, e[f, g] : a[,]) : a {
 
 fn d(e[f] : bool[]) : a {
   let g[h, i] = (array[g : (- 711), h : 961] (array[i : f, j : h] b))[(521 - f), ((if true then 726 else 458) / (- 449))]
-  return d(e)
   return a {rgba {16.2, 99.75, 28.51, 83.78}}
 }
 

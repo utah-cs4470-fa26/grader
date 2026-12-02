@@ -1,6 +1,4 @@
 fn a(b : bool, c : float) : void {
-  return (array[d : (sum[d : 525] 886)] a(true, c))[810]
-  return (if b then a((! b), 15.7) else a((741 <= 956), (39.34 + 96.97)))
   return (if ((! true) != (25.39 < 73.49)) then a(b, 14.53) else a((! b), 54.22))
 }
 

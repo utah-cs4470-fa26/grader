@@ -1,8 +1,8 @@
 fn a(b[c] : int[]) : int {
   let d = b
-  return (a((array[e : b[842], f : (sum[e : c] a(b)), g : (if (654 <= 806) then (- c) else (- c))] (if false then b else b))[603, c, c]) * 714)
+  let xxx = (a((array[e : b[842], f : (sum[e : c] a(b)), g : (if (654 <= 806) then (- c) else (- c))] (if false then b else b))[603, c, c]) * 714)
   let e = (! (! (if ((10.06 - 15.82) <= 55.64) then (array[e : (481 % c), f : (- 103)] (! false)) else (array[e : (sum[e : c] c), f : c] true))[316, (a(d) - (- 825))]))
-  return [(array[f : 14, g : c] 82)][(- c)][(- (sum[f : b, g : c] (- 674))), b][a(d)]
+  let yyy = [(array[f : 14, g : c] 82)][(- c)][(- (sum[f : b, g : c] (- 674))), b][a(d)]
   assert (if ((51.31 / (true + 47.22)) != (- 94.45)) then (array[f : a(b), g : 227] (array[h : g] (! false)))[851, (sum[f : (- a(d)), g : (sum[f : (- c)] (if true then f else f)), h : (if (! false) then 16 else c)] (- h))] else [e, ((! (false || e)) == (a(b) < c))])[667], "f"
   return (if (if (! (array[f : (590 * 707), g : (- 747), h : 425] (! e))[c, (- (- c)), (if e then c else 717)]) then e else (! e)) then a((array[f : c] (array[g : f] b))[c][a((array[f : 91] (533 + f)))]) else (- 445))
 }
@@ -26,7 +26,6 @@ write image (array[k : (sum[k : i, l : i] ((- (sum[m : (e / k), n : k] e)) - h))
 let k = ((a((array[k : g] k)) > i) == false)
 let l[m, n] = (array[l : (array[l : h, m : (d / g), n : 357] [130])[h, c, d][d], m : c] (if ((! k) == true) then (array[n : (m * 857), o : 655] (array[p : c] 15)[h]) else (array[n : a([h, i]), o : c] 429)))[(sum[l : (c - (- (sum[l : c, m : b] d))), m : e] l), (if (array[l : d] (! k))[(if k then (sum[l : (sum[l : g] l)] g) else d)] then h else d)]
 fn o(p : rgba, q : void) : int {
-  return c
   let r[s, t] = (array[r : d, s : a([c])] q)
   assert (if j((if ((if (i >= 228) then g else (! true)) || (o(p, q) < i)) then r[(e % e), e] else q), t) then (if (781 == (n / c)) then (! (false || j(q, d))) else (if k then (array[u : n, v : e, w : 109] k) else (array[u : n, v : m, w : g] k))[c, a([n]), (sum[u : g] e)]) else ((sum[u : (if false then c else d), v : m, w : t] p.b) == ((sum[u : o(p, q), v : (if (! true) then h else h), w : c] f[e, (w - e)]) / (- (sum[u : d, v : d] p.g))))), "u"
   let u = 167

@@ -30,7 +30,6 @@ let m[n, o, p] = (array[m : g, n : i, o : (sum[m : (array[m : (sum[m : j, n : j]
 fn q(r[s] : float[], t[u, v] : rgba[,]) : void {
   let w[x, y] = e
   let z = f((array[z : u] i), (if (array[z : c, A : o, B : (j + v)] z)[j, p, o].c then (if ((! true) && p) then (array[z : i, A : y] q(r, w)) else (array[z : (- p), A : (- c)] q((array[B : k] 97.56), e))) else (array[z : x, A : n] q((if a then r else r), e))), (- p)[c, 94, y])
-  return [[m, m], (array[A : s] m), [m]][p][c, u]
   let A = a
   let B = (u <= i)
   return (array[C : 424, D : v] (array[E : (array[E : s, F : u, G : c] i)[k, k, p], F : o, G : D] (array[H : E] z)[g]))[v, o][(sum[C : s] C), (if B then g else (if ((x != p) && true) then [i] else [n, v, (if A then n else v)])[n]), s]
@@ -46,8 +45,6 @@ fn r() : int[,,] {
 }
 
 fn s() : rgba {
-  return s()
-  return (if a then (if ((! false) || ((! false) != true)) then (if (! i) then (array[t : k, u : (if a then p else j), v : 358] s()) else (if a then (array[t : o, u : j, v : i] s()) else (array[t : g, u : n, v : o] s()))) else (array[t : c, u : p, v : k] rgba {73.75, s().a, (sum[w : n, x : g, y : v] 67.3), 17.64}))[k, ((if (! (! false)) then (- c) else (if a then j else p)) + (sum[t : n, u : c] 302)), (if a then k else (c % o))] else d {rgba {(sum[t : (sum[t : k, u : g] o), u : (o - o), v : n] k), (- s().r), (- s().a), (if (! a) then 28.2 else 46.04)}, true, (5.99 > (58.41 % (if false then 16.85 else 49.32)))}.a)
   let t = b
   let u = b
   let v = k
@@ -70,8 +67,8 @@ fn A(B : bool) : float {
   let C = j
   let D[E] = (if (((if a then 42.09 else A(a)) > e[g, z].b) && (! (y[w] && B))) then (array[D : o, E : (z % x)] (if (if a then false else (! a)) then y else y)) else n)[x, p]
   let F[G, H] = l()
-  return 47.51
-  return (if (if (array[I : H] n)[i].b then a else (array[I : (701 % p), J : H, K : (if false then o else g)] d {s(), a, B})[(- i), z, j].b) then ((if B then 41.85 else (array[I : 885] s())[i].a) / A(true)) else (- (- (s().a + (sum[I : z, J : (- g)] u[i, x, z])))))
+  let xxx = 47.51
+  let yyy = (if (if (array[I : H] n)[i].b then a else (array[I : (701 % p), J : H, K : (if false then o else g)] d {s(), a, B})[(- i), z, j].b) then ((if B then 41.85 else (array[I : 885] s())[i].a) / A(true)) else (- (- (s().a + (sum[I : z, J : (- g)] u[i, x, z])))))
   return 92.62
 }
 

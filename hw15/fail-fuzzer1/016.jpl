@@ -5,8 +5,7 @@ fn b() : rgba {
   let c = a
   let d = (if (false && ((51.65 < 70.26) || true)) then (if ((887 != 415) != (false || (22.81 != b().a))) then a else c) else (array[d : (262 / (array[d : (sum[d : 922] d), e : 106] d)[210, (910 - 722)])] d))
   assert true, "e"
-  return b()
-  return b()
+  let xxx = b()
   return (array[e : (if (953 > (- 147)) then (if true then c else c)[(- 557)] else (sum[e : 125] 735)), f : (sum[e : (if false then (sum[e : 804] e) else a[32]), f : (sum[e : (322 / 99), f : (if false then 530 else 39)] (sum[g : f] g))] 688), g : (132 - ((- 424) * 707))] (array[h : (f + (- 201))] (array[i : e, j : e] b())[(f * 660), (sum[i : g, j : h] e)]))[(array[e : a[645], f : (if true then 355 else (- 106))] (sum[g : (sum[g : 546, h : f] 455)] (- f)))[(sum[e : (735 + (804 * 718)), f : (sum[e : 883, f : (sum[e : 35] 699), g : 271] (- g))] f), (710 * (- 453))], (- (sum[e : (- 354), f : (sum[e : 917] (- 603))] e)), (- 151)][((array[e : 864, f : 695, g : (- (329 + 518))] a) - (if ((- 993) == 304) then ((233 / 417) - 192) else (sum[e : (904 - (439 - 517))] e)))]
 }
 
@@ -53,7 +52,6 @@ fn w(x[y] : int[], z[A, B, C] : e[,,], D[E] : float[]) : int {
   let J = d([(if (829 == u) then (array[J : G, K : q, L : g] D) else (if (H >= I) then (array[J : o, K : i, L : u] b()) else (array[J : 935, K : A, L : y] b()))), (array[J : z[k, I, o].b, K : C, L : (y + (- B))] b())][947])
   let K = v
   let L = I
-  return h
   return (sum[M : H, N : L, O : n] (! (u == (if true then r else K))).b)
 }
 

@@ -4,7 +4,7 @@ fn e(f[g, h] : void[,], i[j, k] : float[,], l[m, n] : rgba[,]) : int[,,] {
   let o = m
   let p[q, r, s] = (array[p : h, q : k, r : n] r)
   let t[u, v] = (if d then i else g)
-  return e((array[w : g] (array[x : o, y : (if (! d) then q else h)] (if (m == b) then f[h, o] else f[c, r])))[r], (array[w : (array[w : u, x : j] j)[(sum[w : q] 29), (sum[w : m] q)], x : h, y : k] (if ((sum[z : y, A : 15] v) >= n) then (if d then (array[z : s, A : c] 19.06) else t) else (array[z : q, A : m] (sum[B : m, C : b] 48.54))))[(sum[w : g] (sum[x : s] g)), (j + v), (- (if (! d) then (if (! false) then o else m) else e(f, t, l)[v, u, (sum[w : j] b)]))], (if ((! (! d)) && false) then l else (array[w : h, x : r] (array[y : o, z : g, A : c] l)[w, k, v][c, x])))
+  let xxx = e((array[w : g] (array[x : o, y : (if (! d) then q else h)] (if (m == b) then f[h, o] else f[c, r])))[r], (array[w : (array[w : u, x : j] j)[(sum[w : q] 29), (sum[w : m] q)], x : h, y : k] (if ((sum[z : y, A : 15] v) >= n) then (if d then (array[z : s, A : c] 19.06) else t) else (array[z : q, A : m] (sum[B : m, C : b] 48.54))))[(sum[w : g] (sum[x : s] g)), (j + v), (- (if (! d) then (if (! false) then o else m) else e(f, t, l)[v, u, (sum[w : j] b)]))], (if ((! (! d)) && false) then l else (array[w : h, x : r] (array[y : o, z : g, A : c] l)[w, k, v][c, x])))
   let w[x, y] = (array[w : 531, x : c] m)
   return (if [false][h] then e(f, (array[z : u, A : v] 21.19), (array[z : (q / (sum[z : (- u)] r)), A : r] n)) else e(f, t, l))
 }
@@ -14,9 +14,9 @@ print "f"
 let f = [(if (! ((! (27.62 != 82.76)) && (! (! false)))) then (- (if (! false) then 8.25 else (sum[f : c, g : false] 23.21))) else 28.64)]
 fn g(h[i, j, k] : void[][,,], l[m] : int[]) : int {
   let n[o] = (array[n : 123] [h])
-  return 709
+  let xxx = 709
   let p = ((- (if false then (array[p : (o + o)] 31.71) else (array[p : b] 13.04))[(if ((j != j) || (! d)) then i else (- (sum[p : c, q : b, r : k] k)))]) >= (sum[p : (sum[p : k, q : m, r : m] 770)] (array[q : k, r : j, s : b] (if d then f else f))[964, (- o), c][d[(sum[q : (sum[q : o, r : o, s : j] q), r : o, s : k] i), b]]))
-  return m
+  let yyy = m
   let q = (array[q : j, r : (if (if p then (! ((sum[q : m] 72.32) < (- 74.94))) else ((o + m) > i)) then (if ((if d then c else i) >= o) then m else o) else j), s : o] c)
   return (sum[r : o, s : g(h, [(- k)]), t : m] r)
 }

@@ -26,7 +26,7 @@ fn o() : e[,,] {
   let q[r, s, t] = o()
   let u[v, w] = (if (if (g != t) then j else (array[u : l, v : (g - t), w : d] j)[m, s, (- r)])[r, k, g] then (if ((sum[u : m, v : k, w : r] m) > l) then (array[u : (- m), v : g] 761) else (array[u : t, v : g] (if a[d] then (array[w : m, x : l] r) else (array[w : s, x : k] t)))[t, 451]) else (array[u : t, v : (if true then (array[u : m, v : n, w : g] d) else false)[s, s, (array[u : r, v : 533] (if false then m else v))[r, (if (b || false) then g else k)]]] v))
   let x = h((if ((if false then p else u.a) > (if ((true || b) == (true && false)) then ((sum[x : t, y : s] 68.67) + 34.98) else (- (sum[x : n, y : m, z : d] 73.0)))) then (if (if (n <= s) then b else b) then (array[x : n, y : (sum[x : d] k), z : (sum[x : d] s)] (array[A : t, B : m] k)) else (array[x : u[r, t], y : (r / r), z : r] u))[r, m, v] else u), (array[x : m, y : k, z : l] (if (m > (- g)) then (array[A : m, B : n] d)[w, (array[A : y, B : x] l)[(sum[A : l, B : m] B), s]] else (v == v)[n, z])))
-  return (array[y : w, z : w, A : (array[y : 505] (if (b == true) then x else (array[z : l] v)))[(if b then r else k)][v]] (if b then e {(if (p < p) then c else A)[y]} else (if false then (if n[l, w, (r % v)] then (if (if b then false else b) then e {x} else e {x}) else e {x}) else (if (if false then m else l) then e {rgba {39.83, p, p, 95.92}} else r[g]))))
+  let xxx = (array[y : w, z : w, A : (array[y : 505] (if (b == true) then x else (array[z : l] v)))[(if b then r else k)][v]] (if b then e {(if (p < p) then c else A)[y]} else (if false then (if n[l, w, (r % v)] then (if (if b then false else b) then e {x} else e {x}) else e {x}) else (if (if false then m else l) then e {rgba {39.83, p, p, 95.92}} else r[g]))))
   return [rgba {i, (- i), (if (k > n) then (sum[y : t, z : d] 14.38) else p), (array[y : s] 81.24)[r]}][w]
 }
 
@@ -47,7 +47,7 @@ let t = ((g + m) * q)
 fn u(v[w] : bool[], x[y] : int[], z : void) : float {
   let A = j[y, m, (sum[A : k] n)]
   let B = (array[B : ((- q) * n)] n)
-  return rgba {(if p[l] then o()[l, k, y] else o()[m, q, q]).a.a, u(p, (array[C : k, D : l] x)[y, l], (array[C : 355, D : (sum[C : t, D : n, E : w] y), E : m] (if r then z else z))[w, q, g]), ((if A then (if (w > n) then 16.43 else i) else 61.7) + u((if b then p else (array[C : y] true)), x, (array[C : y, D : k] z)[k, n])), rgba {(i * i), u([b], B, z), (10.99 / (if r then i else i)), 78.4}.g}.b
+  let xxx = rgba {(if p[l] then o()[l, k, y] else o()[m, q, q]).a.a, u(p, (array[C : k, D : l] x)[y, l], (array[C : 355, D : (sum[C : t, D : n, E : w] y), E : m] (if r then z else z))[w, q, g]), ((if A then (if (w > n) then 16.43 else i) else 61.7) + u((if b then p else (array[C : y] true)), x, (array[C : y, D : k] z)[k, n])), rgba {(i * i), u([b], B, z), (10.99 / (if r then i else i)), 78.4}.g}.b
   let C = rgba {(if ((! A) != ((if false then r else false) || (if A then true else b))) then (- u(p, B, z)) else u((array[C : w] b), x, (array[C : y] z)[(- d)])), u(v, (array[C : m] t), z), ((! (i > i)) || false), (array[C : m, D : (if j[q, n, t] then y else g), E : n] (- i))[m, w, (if A then 233 else l)]}.b
   let D = u(a, (array[D : k] n), z)
   return (sum[E : 961] (if (array[F : l, G : (- n)] (if r then r else A))[(y % 269), 110] then (if v[m] then (array[F : y, G : g, H : (if r then d else 789)] (sum[I : E] i)) else (array[F : 232, G : (l * t), H : E] (sum[I : y] 97.97))) else (array[F : q, G : E, H : t] ((- 92.26) / D)))[[E, (- t), q][y], m, g])

@@ -29,7 +29,7 @@ fn p() : int {
 }
 
 fn q() : void {
-  return (if (if o[(- (- c)), (- o), h] then (! (! (j <= (- c)))) else (! c[i])) then (array[r : (sum[r : p()] (- p())), s : l(c)] (array[t : e] q()))[e, (array[r : c, s : (sum[r : o, s : b, t : h] s), t : i] (t / c))[o, (if false then l(j) else i), b]][(- (if (o > j) then (array[r : e, s : b] b) else (array[r : e, s : o] i))[f, 670])] else (array[r : 201, s : 960, t : b] (if true then (array[u : e, v : h, w : t] q()) else (array[u : b, v : h, w : o] q())))[e, o, o][b, (if (! (h <= (h * p()))) then p() else i), e])
+  let xxx = (if (if o[(- (- c)), (- o), h] then (! (! (j <= (- c)))) else (! c[i])) then (array[r : (sum[r : p()] (- p())), s : l(c)] (array[t : e] q()))[e, (array[r : c, s : (sum[r : o, s : b, t : h] s), t : i] (t / c))[o, (if false then l(j) else i), b]][(- (if (o > j) then (array[r : e, s : b] b) else (array[r : e, s : o] i))[f, 670])] else (array[r : 201, s : 960, t : b] (if true then (array[u : e, v : h, w : t] q()) else (array[u : b, v : h, w : o] q())))[e, o, o][b, (if (! (h <= (h * p()))) then p() else i), e])
   let r = a
   let s[t] = [(! true), (if (m != (if (if true then false else true) then 95.44 else 98.39)) then (array[s : o, t : p()] ((- m) != m)) else (array[s : (- (if false then e else 975)), t : (o - f)] ((- b) == e)))[f, (j - p())], (! ((if (if (p() > o) then (! true) else true) then rgba {m, 83.29, m, 68.09}.r else m) != (84.82 / (sum[s : p(), t : j, u : 259] (sum[v : f, w : h] k)))))]
   let u[v] = (array[u : 628] i)

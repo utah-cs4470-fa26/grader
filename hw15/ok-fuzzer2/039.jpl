@@ -8,7 +8,6 @@ assert true, "b"
 let b[c] = (array[b : (sum[b : (- 756), c : (- 644)] b)] 39.27)
 fn d(e : bool, f : rgba) : rgba {
   let g = f
-  return [g][c]
   return d(false, f)
 }
 

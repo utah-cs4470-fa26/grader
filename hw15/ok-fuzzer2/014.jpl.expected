@@ -33,13 +33,9 @@ const5: db `overflow computing array size`, 0
 const6: dq 704
 const7: db `negative array index`, 0
 const8: db `index too large`, 0
-const9: dq 43.97
-const10: dq 64.81
-const11: dq 1
-const12: dq 0
-const13: dq 34.25
-const14: dq 37.71
-const15: dq 8.0
+const9: dq 64.81
+const10: dq 1
+const11: dq 0
 
 section .text
 c:
@@ -371,32 +367,7 @@ _c:
 		mov [rsp + 8], r10
 		mov r10, [rax + 0]
 		mov [rsp + 0], r10
-	mov rax, [rel const9] ; 43.97
-	push rax
-	movsd xmm1, [rsp]
-	add rsp, 8
-	pxor xmm0, xmm0
-	subsd xmm0, xmm1
-	sub rsp, 8
-	movsd [rsp], xmm0
-	movsd xmm1, [rsp]
-	add rsp, 8
-	pxor xmm0, xmm0
-	subsd xmm0, xmm1
-	sub rsp, 8
-	movsd [rsp], xmm0
-	movsd xmm1, [rsp]
-	add rsp, 8
-	pxor xmm0, xmm0
-	subsd xmm0, xmm1
-	sub rsp, 8
-	movsd [rsp], xmm0
-	movsd xmm0, [rsp]
-	add rsp, 8
-	add rsp, 32 ; Local variables
-	pop rbp
-	ret
-	mov rax, [rel const10] ; 64.81
+	mov rax, [rel const9] ; 64.81
 	push rax
 	movsd xmm0, [rsp]
 	add rsp, 8
@@ -409,7 +380,7 @@ _d:
 	push rbp
 	mov rbp, rsp
 	push rdi
-	mov rax, [rel const11] ; True
+	mov rax, [rel const10] ; True
 	push rax
 	pop rax
 	xor rax, 1
@@ -417,48 +388,11 @@ _d:
 	pop rax
 	cmp rax, 0
 	jne .jump24
-	mov rax, [rel const12] ; False
+	mov rax, [rel const11] ; False
 	push rax
 	pop rax
 .jump24:
 	push rax
-	sub rsp, 16
-	mov rax, [rel const13] ; 34.25
-	push rax
-	mov rax, [rel const14] ; 37.71
-	push rax
-	mov rax, [rel const15] ; 8.0
-	push rax
-	movsd xmm0, [rsp]
-	add rsp, 8
-	movsd xmm1, [rsp]
-	add rsp, 8
-	subsd xmm0, xmm1
-	sub rsp, 8
-	movsd [rsp], xmm0
-	mov rdi, 16
-	call _jpl_alloc
-	; Moving 16 bytes from rsp to rax 
-		mov r10, [rsp + 8]
-		mov [rax + 8], r10
-		mov r10, [rsp + 0]
-		mov [rax + 0], r10
-	add rsp, 16
-	push rax
-	mov rax, 2
-	push rax
-	lea rdi, [rsp + 16]
-	call _d
-	add rsp, 16
-	mov rax, [rbp - 8] ; Address to write return value into
-	; Moving 16 bytes from rsp to rax 
-		mov r10, [rsp + 8]
-		mov [rax + 8], r10
-		mov r10, [rsp + 0]
-		mov [rax + 0], r10
-	add rsp, 32 ; Local variables
-	pop rbp
-	ret
 	sub rsp, 16
 	sub rsp, 16
 	; Moving 16 bytes from rbp - -16 to rsp 
@@ -475,7 +409,7 @@ _d:
 		mov [rax + 8], r10
 		mov r10, [rsp + 0]
 		mov [rax + 0], r10
-	add rsp, 48 ; Local variables
+	add rsp, 32 ; Local variables
 	pop rbp
 	ret
 

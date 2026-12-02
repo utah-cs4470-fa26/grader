@@ -7,7 +7,6 @@ fn a(b : void, c : float) : float {
 show (sum[b : (470 - (sum[b : 621, c : 310] 61))] b)
 
 fn b(c : float) : void {
-  return b(6.85)
   assert (((sum[d : 226] 234) / (- 858)) >= (- 69)), "d"
 }
 

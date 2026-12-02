@@ -6,7 +6,6 @@ fn a() : rgba[,] {
 
 fn b(c[d] : bool[], e[f] : rgba[]) : rgba {
   let g[h] = (array[g : (sum[g : f, h : f] (if false then 58 else d))] 5.73)
-  return b(c, (array[i : 330] e)[h])
   return rgba {80.75, (sum[i : (if false then f else 469)] (- 42.45)), b(c, e).a, 14.9}
 }
 

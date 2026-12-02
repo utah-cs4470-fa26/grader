@@ -3,7 +3,7 @@ let b[c] = (if ((array[b : 887] [b, 126])[726][(sum[b : 423, c : 889] (- (- c)))
 assert ((true || false) && (if (false == false) then (array[d : ((c / c) * (- 567)), e : (if (! true) then c else (- c)), f : (c - (c % 55))] true) else (array[d : 237, e : (- c), f : (- (- 526))] a[(sum[g : e] 152), c]))[154, (if true then (a[(- 894), (- 137), (sum[d : 187] c)] + (- 678)) else a[c, [529][(sum[d : c] c)], 925]), (array[d : (if false then (- 463) else (if true then c else 220))] c)[869]]), "d"
 let d[e, f] = [(if (! (false && false)) then (array[d : (- (924 * c)), e : 644] false) else (array[d : (- (- c)), e : c] ((true == false) || (c < d)))), (if (if (! 18.2) then (false && true) else ((sum[d : c] d) <= 919)) then (if false then (array[d : c, e : 413] false) else (array[d : (- 84), e : (sum[d : c] 648)] false)) else (array[d : c, e : c] (! false)))][285]
 fn g(h[i, j, k] : void[,,]) : rgba {
-  return g((if ((f == (array[l : i, m : i] f)[(- 602), i]) == (j > (if false then k else (429 + k)))) then h else (if (f != i) then (if d[(sum[l : i, m : 415, n : 820] i), (sum[l : j, m : i, n : f] n)] then h else (array[l : f, m : i, n : (- c)] b)) else h)))
+  let xxx = g((if ((f == (array[l : i, m : i] f)[(- 602), i]) == (j > (if false then k else (429 + k)))) then h else (if (f != i) then (if d[(sum[l : i, m : 415, n : 820] i), (sum[l : j, m : i, n : f] n)] then h else (array[l : f, m : i, n : (- c)] b)) else h)))
   let l = ([(array[l : j, m : (sum[l : i] 681), n : (- i)] (! false)), (array[l : (c + i), m : (sum[l : c, m : c, n : i] e), n : j] false)][f][(- c), j, 127] || (! false))
   assert false, "m"
   let m = (! (k >= e))
@@ -18,7 +18,7 @@ let p = d
 fn q(r : bool, s[t, u] : rgba[,], v : void) : float {
   let w[x, y, z] = [(array[w : u, x : k, y : (sum[w : (u - c), x : j, y : j] u)] p), (if (! (n == o)) then (array[w : o, x : 352] (array[y : t, z : u, A : t] p)) else (array[w : c, x : t] (array[y : 652, z : w, A : c] p)))[(sum[w : i, x : 840] c), (if r then (array[w : o, x : f] t) else (array[w : t, x : k] x))[(array[w : i, x : c] o)[c, (sum[w : o, x : k, y : o] k)], o]]][(n + (sum[w : j, x : o, y : k] (if r then (e / i) else e)))]
   let A[B, C] = p
-  return (sum[D : (- u), E : i, F : [(if r then (array[D : B, E : y] 534) else (array[D : B, E : o] c))][B][(if (! r) then c else z), ((if (array[D : c, E : f, F : z] l)[z, (sum[D : 595] i), o] then C else i) / f)]] n)
+  let xxx = (sum[D : (- u), E : i, F : [(if r then (array[D : B, E : y] 534) else (array[D : B, E : o] c))][B][(if (! r) then c else z), ((if (array[D : c, E : f, F : z] l)[z, (sum[D : 595] i), o] then C else i) / f)]] n)
   assert true, "D"
   let D = k
   return q((k <= z), (array[E : f] (if l then s else s))[n], (if (D != C) then (array[E : x, F : (if true then 861 else z)] (array[G : k, H : x] v))[C, j] else (array[E : f, F : (- 566)] (if (! false) then v else v)))[f, (f - u)])

@@ -46,27 +46,6 @@ _d:
 	mov rbp, rsp
 	push rdi
 	push rsi
-	sub rsp, 32
-	sub rsp, 8
-	; Moving 8 bytes from rbp - 16 to rsp 
-		mov r10, [rbp - 16 + 0]
-		mov [rsp + 0], r10
-	pop rsi
-	lea rdi, [rsp + 0]
-	call _d
-	mov rax, [rbp - 8] ; Address to write return value into
-	; Moving 32 bytes from rsp to rax 
-		mov r10, [rsp + 24]
-		mov [rax + 24], r10
-		mov r10, [rsp + 16]
-		mov [rax + 16], r10
-		mov r10, [rsp + 8]
-		mov [rax + 8], r10
-		mov r10, [rsp + 0]
-		mov [rax + 0], r10
-	add rsp, 48 ; Local variables
-	pop rbp
-	ret
 	mov rax, [rel const1] ; 28.9
 	push rax
 	movsd xmm1, [rsp]
@@ -282,7 +261,7 @@ _d:
 		mov [rax + 8], r10
 		mov r10, [rsp + 0]
 		mov [rax + 0], r10
-	add rsp, 80 ; Local variables
+	add rsp, 48 ; Local variables
 	pop rbp
 	ret
 

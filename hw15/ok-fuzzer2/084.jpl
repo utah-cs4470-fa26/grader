@@ -1,6 +1,5 @@
 fn a(b : bool, c[d, e] : int[,]) : int {
   let f = (sum[f : (sum[f : e, g : 629] e)] f)
-  return (sum[g : 607, h : (if false then d else d)] d)
   return (if (! false) then (sum[g : e, h : (351 / e)] e) else (- (- e)))
 }
 

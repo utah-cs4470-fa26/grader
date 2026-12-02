@@ -7,7 +7,6 @@ fn f() : rgba {
 }
 
 fn g() : float {
-  return ((if (70.73 > g()) then (88.45 % g()) else (60.53 % g())) - (if true then (sum[h : c, i : e] g()) else f().g))
   assert (g() > ((sum[h : 948, i : 121] g()) % g())), "h"
   return f().g
 }

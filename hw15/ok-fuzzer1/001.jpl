@@ -21,7 +21,7 @@ let w[x, y, z] = (array[w : (- i), x : p, y : (- (o - (p / (b + s))))] i)
 fn A(B[C] : int[], D : int, E[F, G, H] : void[,,]) : int {
   let I = false
   let J[K, L] = (if true then (if v then (array[J : b, K : x] [(if v then (array[L : r, M : p] b) else (array[L : y, M : j] M))])[C, s] else (if I then (if m then (array[J : o] (if (! f) then (array[K : b, L : y] z) else (array[K : t, L : b] C))) else (array[J : h] (if m then (array[K : J, L : D] o) else (array[K : D, L : F] K)))) else [(array[J : b] (array[K : 500, L : o] L))[k], (array[J : j, K : F] j)])) else [(if ((array[J : j] 9.8)[i] < (sum[J : (sum[J : b, K : j] (- t)), K : x, L : D] (- l))) then (if ((array[J : s, K : h, L : z, M : u] v)[u, t, F, k] && (false && (m != false))) then (array[J : x, K : D] D) else (if v then (if m then (array[J : j, K : C] i) else (array[J : i, K : H] h)) else (if (C < F) then (array[J : u, K : h] H) else (array[J : y, K : t] p)))) else (if ((m || v) && f) then (array[J : (C - G), K : i] (array[L : K] J)[C]) else (if v then (array[J : z, K : b] j) else (if m then (array[J : F, K : h] z) else (array[J : C, K : o] D))))), (array[J : (sum[J : 775] y), K : C] (array[L : r, M : (F % i), N : h] (array[O : t, P : z] M)))[z, k][j, k, 632], (if true then (array[J : o, K : D] (array[L : (sum[L : 794, M : F, N : 345, O : p] D), M : (if v then J else k)] F))[D, A((array[J : j, K : G, L : p] B)[H, z, u], G, E)] else (array[J : y, K : i] (array[L : y, M : k] z))[(sum[J : a[o], K : b, L : A([i], (if m then k else h), E), M : D] s), A(a, 553, E)])])[D]
-  return F
+  let xxx = F
   let M[N] = (array[M : i, N : F, O : A((array[M : h] z), s, E)] [k, (- H), A([727, H, M], O, E), p])[A(B, s, E), b, J[h, C]]
   let O[P] = (array[O : G] f)
   let Q = l
@@ -52,7 +52,7 @@ fn G(H : void) : float {
   let L = B
   let M[N, O, P, Q] = (if B then g else (array[M : k] (array[N : ((- y) * E), O : s, P : 692, Q : t] q))[y][k, A(J, E, (if m then (array[M : K, N : b] (if f then (array[O : K, P : b, Q : u] H) else (array[O : z, P : y, Q : z] H))) else (array[M : A((if L then a else J), z, (array[M : i, N : s, O : E] H)), N : x] (if L then (array[O : M, P : p, Q : D] H) else (array[O : j, P : s, Q : h] H))))[(x * i), z]), k, z])
   let R[S, T, U] = (array[R : o, S : K, T : O] e)
-  return l
+  let xxx = l
   return 90.91
 }
 
@@ -69,7 +69,7 @@ fn H(I : int, J[K, L] : int[,][,], M[N, O, P, Q] : rgba[,,,], R : bool) : int {
 
 fn I(J : float, K : rgba, L : rgba[,,]) : float {
   let M = a
-  return (sum[N : p, O : b] (- l))
+  let xxx = (sum[N : p, O : b] (- l))
   assert f, "N"
   let N[O] = (if (array[N : t, O : j] (if v then f else m))[x, j] then (if (! (s < E)) then (array[N : j, O : u, P : (if B then 919 else (if false then u else i)), Q : h] (array[R : N, S : o] (array[T : D, U : O, V : P] a))[s, k])[z, (if false then (if v then (array[N : h, O : 643] i) else (array[N : z, O : u] o)) else (if (b != j) then (array[N : s, O : i] t) else (array[N : E, O : y] D)))[u, p], H(i, (array[N : p, O : (p / i)] (array[P : (h - E), Q : t] o)), (array[N : (sum[N : t, O : D, P : y] P), O : k] (array[P : k, Q : y, R : i, S : N] d))[721, (- z)], B), H(x, (array[N : x, O : b] (array[P : t, Q : b] t)), (if (o < i) then (if (true || B) then (array[N : t, O : b, P : z, Q : 479] e) else (array[N : u, O : t, P : b, Q : u] K)) else (if v then (array[N : D, O : k, P : y, Q : x] K) else (array[N : y, O : h, P : u, Q : k] d))), (if (! v) then m else (B || (v && m))))] else (if B then (array[N : D, O : (- p)] (if B then (array[P : b, Q : x, R : h] M) else (array[P : k, Q : j, R : s] M))) else (array[N : k, O : (- D)] (array[P : N, Q : b, R : r] (array[S : p] y))))[y, p]) else (array[N : r, O : (- b), P : s] (array[Q : b, R : N, S : D, T : r] (array[U : P, V : i, W : o] (array[X : W] P)))[r, t, t, 427])[p, y, t])[H((array[N : j, O : k, P : s, Q : p] (array[R : 701, S : k] (array[T : z, U : i] x)))[o, h, x, r][r, 812][530, b], (array[N : y, O : o] (if v then (array[P : (sum[P : N] (- y)), Q : b] (array[R : x, S : h] r)) else (array[P : k, Q : u] (if m then (array[R : t, S : x] i) else (array[R : h, S : P] z))))[y, (- N)]), (array[N : E, O : p, P : y, Q : r] (if B then (array[R : o, S : N, T : k, U : j] (if m then d else d)) else (array[R : (- y), S : b, T : (o + o), U : r] (array[V : k, W : S, X : 628, Y : T] K))[D, o, x, (if v then P else k)]))[i, x, o, p], (E >= x)), H(x, (array[N : k, O : r] (if ((78.88 > (sum[P : (- z), Q : (sum[P : E] y)] J)) && v) then (if (array[P : 650] f)[k] then (array[P : (- (k - o)), Q : b] N) else (array[P : z, Q : u] 888)) else (if B then (array[P : t, Q : i] (array[R : Q, S : t] 566))[p, s] else (array[P : h, Q : D] (array[R : N, S : D] x))[u, h]))), (if (m && (if ((- 35.36) != J) then B else (! (o < 553)))) then (array[N : p] (array[O : (- E), P : j, Q : y] (array[R : D, S : h, T : t, U : s] d))[(if B then 262 else b), b, (if (k == s) then j else p)]) else (if (m == B) then [(array[N : t, O : r, P : t, Q : p] C[k, z]), (array[N : (u * t), O : D, P : b, Q : j] K)] else (array[N : o] (if true then (array[O : b, P : t, Q : t, R : h] e) else (array[O : N, P : D, Q : y, R : E] d)))))[D], (if ([(true || false), false, m, (if (f != v) then q[p, s, t, k] else (! true))][o] == B) then f else m)), s]
   assert (if (c == (- (sum[P : (- (- k)), Q : E, R : y, S : (if (! (if f then false else f)) then (array[P : o, Q : O, R : O, S : O] h)[s, j, 142, O] else z)] 47.53))) then (array[P : x, Q : s, R : 944, S : h] (if m then (array[T : P, U : P, V : h] (v || q[268, Q, O, r])) else (array[T : (P + P), U : (array[T : x, U : h, V : R] x)[P, h, o], V : i] ((Q + 820) >= D))))[O, u, E, (s / u)] else (if (c < 7.64) then (if (B && B) then (if (B || (53.82 != 38.64)) then (array[P : D, Q : D, R : j] (array[S : b, T : b, U : r] B)) else (array[P : (sum[P : p, Q : x, R : p] E), Q : D, R : D] (array[S : p, T : h, U : D] v)))[H(x, (array[P : j, Q : O] (array[R : O, S : o] b)), (array[P : k, Q : (- E), R : b, S : s] e), m), y, o] else (array[P : s, Q : z, R : x] (o >= (y % i)))) else (if (if true then (if ((if m then m else v) || m) then v else m) else [(if v then f else f)][(array[P : z, Q : x, R : O, S : 875] D)[o, (- y), i, j]]) then (array[P : s, Q : u, R : (sum[P : b, Q : t] h)] true) else (if true then (if (! f) then (if f then (array[P : D, Q : p, R : k] v) else (array[P : D, Q : j, R : p] m)) else (if m then (array[P : z, Q : D, R : z] v) else (array[P : s, Q : o, R : s] f))) else (array[P : (if m then O else (j / y)), Q : (sum[P : w[j, o, i], Q : r, R : p, S : O] k), R : x] (R <= j))))))[(k + y), E, s], "P"
@@ -79,12 +79,10 @@ fn I(J : float, K : rgba, L : rgba[,,]) : float {
 }
 
 fn J(K : rgba, L : int, M : bool) : float {
-  return l
   let N = (array[N : z, O : u] (if v then I((I((- J(e, O, M)), C[z, p], (if m then (array[P : p, Q : L, R : E] K) else (array[P : t, Q : (x + y), R : i] d))) - c), e, (if (! B) then (array[P : (r + (- b)), Q : E, R : k] e) else (array[P : D, Q : k, R : (- b)] K))) else c))
   let O[P, Q] = (array[O : (if [(if B then (613 >= (- s)) else (! (array[O : o, P : k, Q : j] f)[o, p, E]))][o] then (sum[O : i, P : r] O) else z), P : b] r)
   let R = l
   let S = a
-  return R
   assert M, "T"
   return (if true then (array[T : H(u, (array[T : (- (t - x)), U : s] (array[V : E, W : D, X : L, Y : b] O)[H((- o), (array[V : L, W : t] O), (array[V : b, W : 322, X : Q, Y : y] d), (M || false)), (Q % (sum[V : y, W : k] b)), i, (array[V : D, W : r, X : h, Y : Q] j)[o, j, L, (if m then 177 else r)]]), (array[T : (- (z / L)), U : s, V : E, W : r] (if B then (array[X : U] d) else (array[X : i] d))[k]), false), U : h] e.a)[o, o] else 70.41)
 }

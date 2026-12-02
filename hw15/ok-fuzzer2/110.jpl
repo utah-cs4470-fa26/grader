@@ -1,6 +1,6 @@
 fn a(b : void, c[d, e] : rgba[,]) : float {
-  return (if true then (- 55.05) else (sum[f : 749, g : d] 43.18))
-  return a(b, [c][e])
+  let xxx = (if true then (- 55.05) else (sum[f : 749, g : d] 43.18))
+  let yyy = a(b, [c][e])
   return (44.64 * c[810, 697].g)
 }
 

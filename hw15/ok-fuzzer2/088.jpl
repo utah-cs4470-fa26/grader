@@ -1,6 +1,5 @@
 fn a(b : bool, c[d] : float[]) : float {
   let e = (if ((if b then b else false) && (! b)) then 385 else ((- d) * 414))
-  return 4.5
   return c[(e + (422 * d))]
 }
 

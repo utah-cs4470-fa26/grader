@@ -53,12 +53,6 @@ _a:
 	push rax
 	mov rax, 1
 	push rax
-	call _a
-	push rax
-	pop rax
-	add rsp, 16 ; Local variables
-	pop rbp
-	ret
 	mov rax, [rel const1] ; 67.14
 	push rax
 	mov rax, [rel const2] ; 78.4

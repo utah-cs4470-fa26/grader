@@ -22,7 +22,7 @@ fn p(q[r, s, t] : void[,,], u : float, v[w, x, y] : float[,][,,]) : float {
   let z = ((sum[z : (s - j), A : t, B : n] p((if ((- w) != t) then q else (array[C : n] q)[z]), (if (! e) then 92.8 else (- 26.14)), (array[C : y, D : g, E : x] (array[F : E, G : E] (- u))))) * (if false then (array[z : (o * y), A : (sum[z : w] i)] (array[B : y, C : w] u))[[t, n][r], (sum[z : r, A : (sum[z : x] g)] s)][r, m[t, (- (r % 842))]] else rgba {p(q, p(q, u, v), v), ((- u) + u), (73.57 + (sum[z : x] u)), u}.a))
   let A[B, C] = k
   assert (if e then (! false) else (if (if e then a else (u > [u][j])) then true else a)), "D"
-  return (if a then (sum[D : (d / o), E : (t % i)] u) else (if a then (array[D : (if true then 629 else s), E : i, F : c] A[j, D])[(sum[D : (if false then w else d)] o), (x * (- w)), 558] else (array[D : i, E : B, F : 317] l[g, w])[(sum[D : r, E : (x * t)] E), s, r]).b)
+  let xxx = (if a then (sum[D : (d / o), E : (t % i)] u) else (if a then (array[D : (if true then 629 else s), E : i, F : c] A[j, D])[(sum[D : (if false then w else d)] o), (x * (- w)), 558] else (array[D : i, E : B, F : 317] l[g, w])[(sum[D : r, E : (x * t)] E), s, r]).b)
   let D[E, F, G] = v
   return (u / (array[H : g, I : c, J : G] l)[o, t, C][j, w].b)
 }

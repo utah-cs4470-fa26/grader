@@ -8,7 +8,6 @@ fn e(f[g] : void[]) : int {
 }
 
 fn f(g : float, h[i, j] : rgba[,]) : bool {
-  return (i < c)
   let k = i
   return f((sum[l : (sum[l : b] c), m : 338] g), d)
 }

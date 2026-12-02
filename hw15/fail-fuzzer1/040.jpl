@@ -42,8 +42,7 @@ fn z(A : void, B : void, C : void) : x {
 
 let A = p
 fn B(C[D, E, F] : void[,,], G[H] : float[], I : bool) : float {
-  return 20.79
-  return (- (if h((if (I == true) then n else (array[J : b, K : m, L : k] p)), (array[J : o, K : (sum[J : A] m)] E), (array[J : v] 177)) then (if h(n, (array[J : m, K : m] D), [e]) then (array[J : (- l), K : k, L : e] 46.18) else (array[J : l, K : F, L : p] 81.1)) else (array[J : 117, K : v, L : F] (if r then C else 92.7)))[A, 555, q])
+  let xxx = (- (if h((if (I == true) then n else (array[J : b, K : m, L : k] p)), (array[J : o, K : (sum[J : A] m)] E), (array[J : v] 177)) then (if h(n, (array[J : m, K : m] D), [e]) then (array[J : (- l), K : k, L : e] 46.18) else (array[J : l, K : F, L : p] 81.1)) else (array[J : 117, K : v, L : F] (if r then C else 92.7)))[A, 555, q])
   let J = h((array[J : (if (if (array[J : v, K : l, L : k] I)[E, f, (k + H)] then (I && r) else false) then ((H / d) * l) else o), K : u, L : b] 811), (if (h((if I then (array[J : E, K : H, L : A] k) else (array[J : f, K : p, L : l] l)), (array[J : p, K : o] H), [(sum[J : E, K : F] b), a, d]) == r) then (array[J : m, K : k] v) else (array[J : p, K : (sum[J : b] b)] (if w then u else J))), [t])
   assert (o < p), "K"
   let K[L, M, N] = C

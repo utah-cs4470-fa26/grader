@@ -7,7 +7,7 @@ fn i(j : rgba, k : void) : void {
   let m[n, o, p] = e
   assert l, "q"
   let q[r, s] = (array[q : 338, r : f] d)
-  return (if (! (! (l && (! (l == true))))) then l else (if ((! (if (n > 811) then (! l) else l)) && (true && false)) then (if ((sum[t : d, u : d] 941) != n) then i([j, j, j][(758 - c)], k) else (if ((- 25.92) != (sum[t : h, u : h] 52.69)) then i(j, k) else k)) else (n < d)[(sum[t : (if false then h else g), u : m[b, c, h]] n)]))
+  let xxx = (if (! (! (l && (! (l == true))))) then l else (if ((! (if (n > 811) then (! l) else l)) && (true && false)) then (if ((sum[t : d, u : d] 941) != n) then i([j, j, j][(758 - c)], k) else (if ((- 25.92) != (sum[t : h, u : h] 52.69)) then i(j, k) else k)) else (n < d)[(sum[t : (if false then h else g), u : m[b, c, h]] n)]))
   return k
 }
 
@@ -15,7 +15,7 @@ fn j(k : bool) : bool {
   let l = (sum[l : (- f), m : h] (- ((array[n : b, o : l] 46.06)[(- m), l] + (- 95.34))))
   assert k, "m"
   let m = l
-  return ((! (j(true) || j((l > 65.98)))) || ((((- (- l)) != (25.18 + 14.65)) && false) && (array[n : g, o : c] (array[p : o, q : d] k))[(if false then (f - 948) else f), d][(if (g >= 967) then (array[n : d, o : h] b) else (array[n : d, o : d] g))[f, f], g]))
+  let xxx = ((! (j(true) || j((l > 65.98)))) || ((((- (- l)) != (25.18 + 14.65)) && false) && (array[n : g, o : c] (array[p : o, q : d] k))[(if false then (f - 948) else f), d][(if (g >= 967) then (array[n : d, o : h] b) else (array[n : d, o : d] g))[f, f], g]))
   let n[o, p, q] = (array[n : ((h / (sum[n : (b - c), o : 295] (- n))) + (g / (if (false || (false || true)) then (if k then a else e)[(g - 223), (- c), b] else 417))), o : (sum[n : ((sum[n : d, o : (if (k || false) then (sum[n : h] n) else 722)] c) % h), o : (sum[n : f, o : d] c)] (array[p : ((sum[p : n, q : f] b) * f), q : f] p)[h, d]), p : f] (array[q : h, r : (- f)] 13.48)[f, (sum[q : g, r : b, s : n] (- 981))])
   return k
 }
@@ -42,7 +42,7 @@ let q[r, s, t] = (array[q : g, r : d, s : 917] (- (if (true || ((b != l) != (m()
 fn u() : float {
   let v[w, x] = (if (if ((78.03 <= (array[v : 577, w : f, x : b] 49.31)[h, (- p), b]) || m()) then m() else (! m())) then (array[v : t, w : s] o) else (array[v : s] (array[w : 393, x : r, y : v] (array[z : o, A : w] x)))[(- (o + (- g)))][s, f, d])
   let y = 580
-  return (if ((sum[z : (r % y), A : l, B : h] s) != 422) then (array[z : x] (if (u() == 90.95) then rgba {u(), u(), 15.38, 10.96} else rgba {41.39, u(), u(), u()})) else (array[z : y] rgba {(- u()), 31.43, (u() / u()), q[x, y, d]}))[t].a
+  let xxx = (if ((sum[z : (r % y), A : l, B : h] s) != 422) then (array[z : x] (if (u() == 90.95) then rgba {u(), u(), 15.38, 10.96} else rgba {41.39, u(), u(), u()})) else (array[z : y] rgba {(- u()), 31.43, (u() / u()), q[x, y, d]}))[t].a
   assert false, "z"
   assert (g <= 235), "z"
   return u()

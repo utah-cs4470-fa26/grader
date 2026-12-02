@@ -40,12 +40,6 @@ b:
 _b:
 	push rbp
 	mov rbp, rsp
-	call _b
-	push rax
-	pop rax
-	add rsp, 0 ; Local variables
-	pop rbp
-	ret
 	mov rax, [rel const1] ; 169
 	push rax
 	sub rsp, 8 ; Add alignment

@@ -197,24 +197,6 @@ _e:
 	call _fail_assertion
 	add rsp, 8 ; Remove alignment
 .jump11:
-	sub rsp, 32
-	sub rsp, 8 ; Add alignment
-	lea rdi, [rsp + 8]
-	call _e
-	add rsp, 8 ; Remove alignment
-	mov rax, [rbp - 8] ; Address to write return value into
-	; Moving 32 bytes from rsp to rax 
-		mov r10, [rsp + 24]
-		mov [rax + 24], r10
-		mov r10, [rsp + 16]
-		mov [rax + 16], r10
-		mov r10, [rsp + 8]
-		mov [rax + 8], r10
-		mov r10, [rsp + 0]
-		mov [rax + 0], r10
-	add rsp, 40 ; Local variables
-	pop rbp
-	ret
 	mov rax, [rel const11] ; False
 	push rax
 	pop rax
@@ -243,7 +225,7 @@ _e:
 		mov [rax + 8], r10
 		mov r10, [rsp + 0]
 		mov [rax + 0], r10
-	add rsp, 72 ; Local variables
+	add rsp, 40 ; Local variables
 	pop rbp
 	ret
 

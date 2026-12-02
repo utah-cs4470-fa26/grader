@@ -191,10 +191,7 @@ _a:
 	call _a
 	add rsp, 24
 	push rax
-	pop rax
-	add rsp, 8 ; Local variables
-	pop rbp
-	ret
+	sub rsp, 8 ; Add alignment
 	; Allocating 8 bytes for the pointer
 	sub rsp, 8
 	; Computing bound for 'g'
@@ -331,9 +328,10 @@ _a:
 		mov [rsp + 0], r10
 	call _a
 	add rsp, 24
+	add rsp, 8 ; Remove alignment
 	push rax
 	pop rax
-	add rsp, 8 ; Local variables
+	add rsp, 16 ; Local variables
 	pop rbp
 	ret
 

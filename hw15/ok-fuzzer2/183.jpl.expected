@@ -320,14 +320,6 @@ imul rdi, [rsp + 0 + 8] ; multiply by (sum[b : 535, c : 795] c)
 	; Free all loop variables
 	add rsp, 16
 	; array left on stack
-	sub rsp, 8 ; Add alignment
-	call _a
-	add rsp, 8 ; Remove alignment
-	push rax
-	pop rax
-	add rsp, 24 ; Local variables
-	pop rbp
-	ret
 	mov rax, [rel const8] ; True
 	push rax
 	pop rax

@@ -1,5 +1,5 @@
 fn a(b : void) : bool {
-  return (array[c : 907, d : (724 + 928)] true)[(- (sum[c : 32] 853)), (- 409)]
+  let xxx = (array[c : 907, d : (724 + 928)] true)[(- (sum[c : 32] 853)), (- 409)]
   let c[d, e] = (array[c : (871 + 658), d : (78 * 467)] b)
   return true
 }

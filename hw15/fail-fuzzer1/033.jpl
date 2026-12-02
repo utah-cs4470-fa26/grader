@@ -10,11 +10,11 @@ let k = e
 let l = false
 assert b, "m"
 fn m() : void[] {
-  return m()
+  let xxx = m()
   let n = (if (true && (l == l)) then (array[n : ((sum[n : j, o : k, p : c] h) - h), o : (if (! (if true then b else false)) then (sum[n : h, o : j] o) else h)] (sum[p : (- k), q : (if l then h else k), r : j] a)) else (array[n : i, o : f] (- ((sum[p : j] 88.5) % 42.49))))[c, h]
   let o[p, q] = (if l then [(if (a < n) then (array[o : i, p : e] f) else g)[e, i], i] else (array[o : e, p : c] (if (h <= p) then (array[q : h] o) else (array[q : j] p)))[999, (if (l > a) then k else e)])
   let r = ((((- n) != 35.18) != true) || true)
-  return (array[s : 12] (if false then (if (l || (true == r)) then (array[t : h, u : i] m()[k])[(sum[t : (i / j), u : p] (- h)), (p + j)] else (if r then (if l then m()[f] else d) else m()[p])) else (if (! (! l)) then m()[s] else (if l then m()[(sum[t : 742, u : h, v : h] i)] else r))))
+  let yyy = (array[s : 12] (if false then (if (l || (true == r)) then (array[t : h, u : i] m()[k])[(sum[t : (i / j), u : p] (- h)), (p + j)] else (if r then (if l then m()[f] else d) else m()[p])) else (if (! (! l)) then m()[s] else (if l then m()[(sum[t : 742, u : h, v : h] i)] else r))))
   return m()
 }
 
@@ -38,9 +38,8 @@ a : void
 fn s(t : r, u : void) : bool {
   let v[w, x, y] = (array[v : i, w : (array[v : 925, w : (q / (sum[v : k, w : c, x : c] h))] (array[x : (if l then p else q), y : 352, z : h] (e + c)))[q, (sum[v : (- c), w : p, x : (array[v : e, w : c, x : j] w)[e, e, k]] c)][i, h, (sum[v : i, w : e, x : e] 269)], x : j] m())
   let z[A, B] = k
-  return (! b)
+  let xxx = (! b)
   assert (! false), "C"
-  return b
   return b
 }
 

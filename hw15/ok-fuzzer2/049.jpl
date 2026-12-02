@@ -1,6 +1,5 @@
 fn a() : bool {
   let b = (sum[b : (- 271)] (46 + b))
-  return true
   return ((if a() then (! false) else true) || false)
 }
 

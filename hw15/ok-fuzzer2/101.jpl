@@ -1,6 +1,5 @@
 fn a() : int {
   let b = [207]
-  return a()
   return (if (if (78.4 > 67.14) then false else true) then a() else (- (- 664)))
 }
 

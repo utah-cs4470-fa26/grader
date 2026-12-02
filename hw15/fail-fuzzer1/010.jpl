@@ -1,6 +1,6 @@
 let a[b, c] = (array[a : 552, b : 264] 325)
 fn d(e[f] : bool[], g[h, i, j] : rgba[,,]) : int[,] {
-  return d((if (i >= (j / i)) then [(array[k : b, l : (- b)] true)[(c - f), b]] else e), (if true then (if false then (if false then (array[k : b, l : j] g) else (array[k : c, l : j] g)) else (array[k : f, l : 941] g)) else (if true then (array[k : i, l : h] g) else (array[k : b, l : b] g)))[f, j])
+  let xxx = d((if (i >= (j / i)) then [(array[k : b, l : (- b)] true)[(c - f), b]] else e), (if true then (if false then (if false then (array[k : b, l : j] g) else (array[k : c, l : j] g)) else (array[k : f, l : 941] g)) else (if true then (array[k : i, l : h] g) else (array[k : b, l : b] g)))[f, j])
   assert true, "k"
   let k[l, m, n] = (if (if (! true) then (array[k : 560] (e[k] && (! true))) else (- j)[(- i)])[i] then (if (false != (! (array[k : f, l : c] false)[66, i])) then (array[k : h] g)[(if false then (sum[k : c, l : (- h), m : 256] (if true then k else 695)) else i)] else g) else (array[k : (f / f), l : b] (array[m : c] g)[b])[b, (sum[k : 247] k)])
   let o[p, q] = (array[o : (- (if (if (if true then e[34] else (c >= f)) then (50.81 <= (sum[o : 1] 82.08)) else false) then (if (! false) then m else f) else i)), p : c] k)
@@ -37,8 +37,7 @@ let w = t
 fn x(y[z] : l[]) : bool {
   let A = h
   let B[C] = e
-  return x((array[D : n] (array[E : l {i, true}.a, F : D, G : (- 425)] l {315, x(y)})[(if (! true) then t else 938), s, u]))
-  return true
+  let xxx = x((array[D : n] (array[E : l {i, true}.a, F : D, G : (- 425)] l {315, x(y)})[(if (! true) then t else 938), s, u]))
   let D[E, F] = a
   return (x((if (x(y) || true) then (array[G : n, H : v, I : w] y) else (array[G : f, H : 184, I : E] false))[i, (z * E), t]) == (array[G : c, H : z, I : w] ((if false then (- 46.09) else (61.44 / 53.12)) != (sum[J : (if true then G else C)] (sum[K : b] 19.78))))[628, (if (p != (i * b)) then (array[G : F, H : (- p)] c) else A)[n, F], z])
 }

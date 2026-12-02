@@ -542,21 +542,6 @@ _c:
 	call _c
 	add rsp, 16
 	add rsp, 8 ; Remove alignment
-	sub rsp, 16
-	; Moving 16 bytes from rbp - 24 to rsp 
-		mov r10, [rbp - 24 + 8]
-		mov [rsp + 8], r10
-		mov r10, [rbp - 24 + 0]
-		mov [rsp + 0], r10
-	mov rax, [rbp - 8] ; Address to write return value into
-	; Moving 16 bytes from rsp to rax 
-		mov r10, [rsp + 8]
-		mov [rax + 8], r10
-		mov r10, [rsp + 0]
-		mov [rax + 0], r10
-	add rsp, 40 ; Local variables
-	pop rbp
-	ret
 	mov rax, [rel const19] ; 73
 	push rax
 	sub rsp, 8
@@ -622,7 +607,7 @@ _c:
 		mov [rax + 8], r10
 		mov r10, [rsp + 0]
 		mov [rax + 0], r10
-	add rsp, 56 ; Local variables
+	add rsp, 40 ; Local variables
 	pop rbp
 	ret
 

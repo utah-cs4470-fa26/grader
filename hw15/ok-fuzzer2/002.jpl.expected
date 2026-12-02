@@ -36,12 +36,6 @@ c:
 _c:
 	push rbp
 	mov rbp, rsp
-	call _c
-	push rax
-	pop rax
-	add rsp, 0 ; Local variables
-	pop rbp
-	ret
 	sub rsp, 24
 	; Moving 24 bytes from r12 - 40 to rsp 
 		mov r10, [r12 - 40 + 16]

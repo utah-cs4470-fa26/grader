@@ -3,13 +3,13 @@ fn a(b[c, d] : void[,], e : int) : rgba {
   let h = e
   let i = false
   let j[k, l, m] = (if (if (array[j : (- d), k : c] (array[l : j, m : d, n : c] i))[(- 911), (g * e)][c, (- ((sum[j : e, k : c] e) + c)), 111] then (if (false && ((if true then h else h) <= e)) then ((if (i || i) then (if true then i else i) else (true || false)) && (array[j : e, k : g] true)[h, f[e]]) else (if ((if i then 535 else 472) == d) then (i || (if i then i else i)) else (h < h))) else false) then (array[j : g, k : e, l : d] (! true)) else (if ((! true) && ((- c) >= h)) then (array[j : d, k : c] (array[l : d, m : k, n : 102] (d < e))) else (array[j : g, k : g] (array[l : 489, m : g, n : (if i then 695 else g)] i)))[(- 165), (d - (sum[j : (- h), k : 70, l : h] (- d)))])
-  return a(b, c)
+  let xxx = a(b, c)
   return (if (false != i) then (array[n : e, o : h] (array[p : (if i then l else n), q : c, r : n] a(b, h))[597, c, m])[(sum[n : g] 382), e] else rgba {((a(b, c).r + (sum[n : 663, o : (if i then 763 else d), p : f[45]] 14.94)) * (sum[n : (e + (if i then l else g))] (- (- 57.23)))), (sum[n : g] 23.36), (if (g != c) then a(b, e)[109] else (sum[n : 916] (sum[o : m] (if true then 51.53 else 39.04)))), (if (i == (false != true)) then (if j[d, m, 522] then (sum[n : d, o : (sum[n : h, o : m, p : e] c)] (sum[p : 653, q : l, r : n] 84.69)) else ((sum[n : g] 32.61) + 57.52)) else (- 79.78))})
 }
 
 fn b() : rgba {
   let c = 44.49
-  return b()
+  let xxx = b()
   let d = b()
   assert (if (! (((if false then c else (c % c)) <= d.b) || (array[e : 988, f : 265] (143 <= e))[89, 434])) then (if true then ((612 != 574) && true) else (false || (b().r <= b().g))) else (c < (if (if (! (c == c)) then (! (! false)) else (93.72 < c)) then 67.93 else b().b))), "e"
   assert (if (((50 / 842) > (if (! (! false)) then (- 552) else 67)) && (if ((if false then (71.93 != c) else (true && false)) && (! (72.18 != 67.19))) then (if (if true then true else true) then (true != true) else (! (c == 0.09))) else (if (! (true || false)) then true else true))) then (if (! (((false || false) == (954 == 802)) || ((sum[e : 571, f : 1000, g : 837] g) < (983 - 304)))) then true else (((32 + 394) - 617) != ((sum[e : 45, f : 234] 548) - (- 158)))) else (! true)), "e"
@@ -62,11 +62,10 @@ let n = f(f((if (array[n : d, o : j, p : d] false)[(sum[n : 627] 464), j, l] the
 time let o[p, q] = (if (k >= (sum[o : (sum[o : 747, p : 361] l)] (array[p : 829, q : d, r : 91] k)[(sum[p : o, q : o] q), o, (- j)])) then (array[o : (- (if (! false) then l else d)), p : (sum[o : [l][l], p : j, q : 228] (if true then j else o))] m()) else (array[o : (sum[o : (- k)] d), p : (l - 530)] n))
 let r = (array[r : 283, s : (k * (if (array[r : p, s : (j * q), t : (if false then p else k)] (t <= q))[(- (sum[r : 481, s : p, t : q] d)), q, d] then j else (if false then l else j)))] (d < (sum[t : (j / q), u : (sum[t : j, u : (sum[t : p] p), v : j] u)] (array[v : r, w : r] (- w))[j, d])))
 fn s(t[u, v, w] : void[,,]) : float {
-  return (sum[x : (if (if r[w, k] then (if ((p > d) != (l <= u)) then (m() == (18.98 % n)) else ((sum[x : w, y : 718, z : p] q) <= u)) else (array[x : (sum[x : w] q)] (l != k))[q]) then k else w), y : v, z : v] n)
-  return b().b
+  let xxx = (sum[x : (if (if r[w, k] then (if ((p > d) != (l <= u)) then (m() == (18.98 % n)) else ((sum[x : w, y : 718, z : p] q) <= u)) else (array[x : (sum[x : w] q)] (l != k))[q]) then k else w), y : v, z : v] n)
+  let yyy = b().b
   let x = t
   let y = x
-  return e(j)
   return o[(sum[z : k, A : (sum[z : v, A : d] k), B : j] q), (if (if ((- e(l)) > (if (k > l) then o[v, u] else g.g)) then (false && ((l - u) == (sum[z : l, A : k, B : p] 96))) else (! (array[z : 240, A : p, B : u] false)[q, u, k])) then (if (! (! false)) then (array[z : (sum[z : l, A : d] k), A : q] d) else (array[z : w, A : i[k, k, d]] (j / d)))[i[(- p), j, w], (sum[z : i[v, 442, (sum[z : j, A : q] l)], A : l, B : (d % v)] 438)] else p)]
 }
 
@@ -76,7 +75,7 @@ let t[u, v, w] = (if (array[t : d, u : d, v : (if true then d else l)] (! true))
 fn x(y : float, z[A] : int[,][][], B[C] : int[]) : int {
   assert (if ((- C) != l) then (array[D : u] (array[E : D, F : j] false)) else (array[D : w, E : u, F : (sum[D : C, E : w] j)] [r, r])[385, q, (if (q < p) then A else (p / j))])[x(m(), (array[D : A] (array[E : v] (array[F : u, G : q] C))), (array[D : v, E : d, F : A] B)[(sum[D : A, E : u] u), (d % (- k)), A])][(sum[D : k, E : k, F : k] D), d], "D"
   let D = r
-  return (- 148)
+  let xxx = (- 148)
   let E = d
   let F[G] = z
   return l

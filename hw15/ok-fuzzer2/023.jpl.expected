@@ -86,50 +86,6 @@ _b:
 	pop rax
 	neg rax
 	push rax
-	sub rsp, 8
-	; Moving 8 bytes from rbp - 16 to rsp 
-		mov r10, [rbp - 16 + 0]
-		mov [rsp + 0], r10
-	sub rsp, 8
-	; Moving 8 bytes from rbp - 16 to rsp 
-		mov r10, [rbp - 16 + 0]
-		mov [rsp + 0], r10
-	pop rax
-	pop r10
-	cmp rax, r10
-	setl al
-	and rax, 1
-	push rax
-	pop rax
-	cmp rax, 0
-	je .jump10
-	sub rsp, 8
-	; Moving 8 bytes from rbp - 8 to rsp 
-		mov r10, [rbp - 8 + 0]
-		mov [rsp + 0], r10
-	pop rdi
-	call _b
-	push rax
-	pop rdi
-	call _b
-	push rax
-	jmp .jump11
-.jump10:
-	sub rsp, 8
-	; Moving 8 bytes from rbp - 8 to rsp 
-		mov r10, [rbp - 8 + 0]
-		mov [rsp + 0], r10
-	pop rdi
-	call _b
-	push rax
-	pop rdi
-	call _b
-	push rax
-.jump11:
-	pop rax
-	add rsp, 16 ; Local variables
-	pop rbp
-	ret
 	mov rax, [rel const15] ; 65.46
 	push rax
 	mov rax, [rel const16] ; 81.17
@@ -144,13 +100,13 @@ _b:
 	push rax
 	pop rax
 	cmp rax, 0
-	je .jump12
+	je .jump10
 	sub rsp, 8
 	; Moving 8 bytes from rbp - 8 to rsp 
 		mov r10, [rbp - 8 + 0]
 		mov [rsp + 0], r10
-	jmp .jump13
-.jump12:
+	jmp .jump11
+.jump10:
 	sub rsp, 8
 	; Moving 8 bytes from rbp - 8 to rsp 
 		mov r10, [rbp - 8 + 0]
@@ -158,7 +114,7 @@ _b:
 	pop rdi
 	call _b
 	push rax
-.jump13:
+.jump11:
 	pop rdi
 	call _b
 	push rax

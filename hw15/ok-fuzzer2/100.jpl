@@ -1,6 +1,5 @@
 time let a = 10.67
 fn b() : void {
-  return b()
   let c = 169
   return b()
 }

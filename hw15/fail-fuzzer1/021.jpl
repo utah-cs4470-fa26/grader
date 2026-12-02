@@ -2,7 +2,7 @@ let a[b, c] = (if (45.17[(- (- (- 51)))] || (((true || (! false)) && (if true th
 let d = rgba {(array[d : (if ((! true) && (if true then true else false)) then (sum[d : 483, e : c] d) else (b - 136)), e : (if (if false then (c != c) else false) then b else 500)] (if (e >= d) then 76.32 else (- (- 35.16))))[(if (54.21 >= (sum[d : c, e : b] 37.21)) then (array[d : (sum[d : 524, e : b] b)] b) else (array[d : b] c))[(sum[d : c] (sum[e : (c - d), f : (sum[e : 21, f : c] f), g : (- b)] (g / 119)))], (if ((- (sum[d : c] 53.35)) <= (17.12 * (sum[d : 422, e : 371] 32.04))) then b else b)], (((if (if (! false) then (c > c) else true) then (sum[d : 757, e : (- b), f : (- 22)] b) else (array[d : b, e : 495, f : b] 42.1)[(192 % 433), (b * c), (708 * c)]) * 16.83) * ((- 37.12.g) % [(sum[d : c, e : 358] 10.86)])), (49.19 * (if (! (! (b != 56))) then (- (92.04 + 45.8)) else (- (40.08 / 11.43)))), (- (sum[d : 772, e : (b / ((681 * 119) * b))] (sum[f : b, g : c, h : (sum[f : e, g : b] b)] 32.26)))}
 fn e(f[g, h] : bool[,], i[j, k, l] : bool[][,,]) : bool[,] {
   let m[n, o, p] = (if [(! (if false then true else (false != false)))][(- (sum[m : k, n : (- 400), o : l] (sum[p : h, q : g] o)))] then (array[m : b, n : k, o : (sum[m : g] ((sum[n : l, o : c, p : g] (- h)) + c))] rgba {(array[p : c] (- 78.58))[b], (if (if f[k, n] then (m >= n) else (! false)) then d.a else (array[p : 344] 70.57)[o]), (- (- 62.32)), 3.72}) else (array[m : j, n : b, o : (- b)] d))
-  return (array[q : (- 565), r : c] (j < [c, 562, (sum[s : k, t : o] n)][n]))
+  let xxx = (array[q : (- 565), r : c] (j < [c, 562, (sum[s : k, t : o] n)][n]))
   let q = b
   let r[s, t] = [e((array[r : n, s : j] ((c != r) != (true || false))), (if (d.b != 15.63) then [i][b] else (array[r : n, s : k, t : (if false then 223 else p)] [true]))), e((array[r : (sum[r : o, s : true] k), s : h] ((! false) && f[q, 443])), (if (false != (n > k)) then i else i)), e((if (! false) then l else f), (array[r : (- q)] i)[c])][l]
   let u[v] = [p, (if (((array[u : t, v : g, w : h] 31.8)[g, k, (sum[u : t, v : o] u)] / 29.37) >= 53.5) then (- (- h)) else p)]
@@ -19,7 +19,7 @@ fn o(p : int) : bool {
   let t = 333
   let u = (if (d.g > (sum[u : j, v : (array[u : j, v : n, w : r] j)[m, (sum[u : r] i), n], w : c] (if o(f) then d.r else (- 63.59)))) then (array[u : 393, v : (c * l), w : f[i]] d)[j, [j, t, (j / p)][(array[u : s, v : n, w : i] 386)[f, n, r]], p] else g[n, i]).r
   let v[w, x] = e((if false then (array[v : t] (array[w : b, x : 468] q))[[l, t, l][(if true then n else p)]] else (array[v : r, w : (array[v : s, w : p] l)[f, 437]] q))[c, m], (array[v : (sum[v : i] r)[t][(sum[v : f, w : b] (if (i >= l) then (t * f) else 236))], w : (if (! ((sum[v : f, w : l, x : n] u) == u)) then c else p), x : (- p)] (if (! (array[y : l, z : s, A : t] false)[m, v, n]) then h else [o((- w))])))
-  return (! o(t))
+  let xxx = (! o(t))
   return (if ((array[y : m] (- 59.57))[r] != (- 53.57)) then (o(333) && (! true)) else (r.a != 32.27))
 }
 
@@ -55,7 +55,7 @@ fn u(v[w, x, y] : bool[,,]) : void {
   let z = (- 1)
   let A = s[(- i), y].a
   let B[C, D, E] = (array[B : (sum[B : (- m), C : (- m), D : w] (array[E : (if t then b else b)] (array[F : B, G : f, H : z] m))[y][B, (sum[E : y, F : B] E), n]), C : m, D : f] h[f])
-  return u(v)
+  let xxx = u(v)
   assert (if p((array[F : l, G : j] a)) then (array[F : C] p((array[G : D, H : w] g))) else [p((array[F : x, G : l] s)), ((if true then (D == y) else true) || false)])[(if ((x == (c * (- x))) || (array[F : z, G : C] (A < 32.85))[j, f]) then b else j)], "F"
   return u(v)
 }

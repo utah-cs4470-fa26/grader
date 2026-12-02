@@ -23,7 +23,7 @@ read image "m.png" to m
 
 let n[o] = (if h then [[(array[n : (- a), o : k] g), (array[n : k, o : (k / 966)] 90.77)], [(array[n : (if true then a else k), o : j] g)]] else (array[n : (sum[n : 121, o : j] n)] [(array[o : k, p : (- a)] g), (array[o : n, p : a] g), (array[o : (j + 50), p : a] 37.43)]))[(a * 494)]
 fn p(q : rgba, r : bool, s : int) : float {
-  return (- p(q, j[r].c.a, o))
+  let xxx = (- p(q, j[r].c.a, o))
   assert ((if (r || h) then o else s) != k), "t"
   let t = i
   let u[v, w, x] = (array[u : a, v : s, w : s] [d, d])
@@ -33,7 +33,7 @@ fn p(q : rgba, r : bool, s : int) : float {
 
 let q = o
 fn r(s[t] : float[]) : void {
-  return (if (if ((q != (- j)) && (if (d && d) then (if h then false else h) else (97.07 > g))) then (if h then (if (q > j) then h else (h || false)) else (if d then (if true then true else d) else (o <= q))) else h) then (if h then [r(s)] else (array[u : t] (if h then r(s) else r(s)))) else [true[a, a].a])[(sum[u : (if ((array[u : 99, v : 3, w : q] 46.39)[(a * a), a, (- a)] != g) then t else q)] (396 + (- j)))]
+  let xxx = (if (if ((q != (- j)) && (if (d && d) then (if h then false else h) else (97.07 > g))) then (if h then (if (q > j) then h else (h || false)) else (if d then (if true then true else d) else (o <= q))) else h) then (if h then [r(s)] else (array[u : t] (if h then r(s) else r(s)))) else [true[a, a].a])[(sum[u : (if ((array[u : 99, v : 3, w : q] 46.39)[(a * a), a, (- a)] != g) then t else q)] (396 + (- j)))]
   let u[v, w] = (if true then (array[u : (sum[u : 803, v : (sum[u : 927, v : j] q)] u), v : (sum[u : (sum[u : a, v : q] k), v : (a / o)] q)] h.c)[(if true then (array[u : k, v : k] t) else (array[u : a, v : j] k))[t, q], t] else c {(false || (! d)), f.c.b}).b
   assert (d && (w <= v)), "x"
   assert h, "x"

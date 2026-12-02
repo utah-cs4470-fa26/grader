@@ -24,37 +24,30 @@ extern _to_int
 extern _to_float
 
 section .data
-const0: dq 967
-const1: dq 486
-const2: dq 841
-const3: dq 222
-const4: dq 98.52
-const5: dq 56.94
-const6: db `b`, 0
-const7: dq 103
-const8: db `non-positive loop bound`, 0
-const9: dq 1
-const10: dq 0
-const11: dq 14.99
-const12: dq 787
-const13: dq 48.76
-const14: dq 114
-const15: dq 44.78
+const0: dq 486
+const1: dq 841
+const2: dq 222
+const3: dq 98.52
+const4: dq 56.94
+const5: db `b`, 0
+const6: dq 103
+const7: db `non-positive loop bound`, 0
+const8: dq 1
+const9: dq 0
+const10: dq 14.99
+const11: dq 787
+const12: dq 48.76
+const13: dq 114
+const14: dq 44.78
 
 section .text
 a:
 _a:
 	push rbp
 	mov rbp, rsp
-	mov rax, [rel const0] ; 967
+	mov rax, [rel const0] ; 486
 	push rax
-	pop rax
-	add rsp, 0 ; Local variables
-	pop rbp
-	ret
-	mov rax, [rel const1] ; 486
-	push rax
-	mov rax, [rel const2] ; 841
+	mov rax, [rel const1] ; 841
 	push rax
 	pop rax
 	pop r10
@@ -67,7 +60,7 @@ _a:
 	je .jump1
 	call _a
 	push rax
-	mov rax, [rel const3] ; 222
+	mov rax, [rel const2] ; 222
 	push rax
 	pop rax
 	pop r10
@@ -77,9 +70,9 @@ _a:
 	push rax
 	jmp .jump2
 .jump1:
-	mov rax, [rel const4] ; 98.52
+	mov rax, [rel const3] ; 98.52
 	push rax
-	mov rax, [rel const5] ; 56.94
+	mov rax, [rel const4] ; 56.94
 	push rax
 	movsd xmm0, [rsp]
 	add rsp, 8
@@ -111,13 +104,13 @@ _a:
 	pop rax
 	cmp rax, 0
 	jne .jump4
-	lea rdi, [rel const6] ; 'b'
+	lea rdi, [rel const5] ; 'b'
 	call _fail_assertion
 .jump4:
 	; Allocating 8 bytes for the sum
 	sub rsp, 8
 	; Computing bound for 'b'
-	mov rax, [rel const7] ; 103
+	mov rax, [rel const6] ; 103
 	push rax
 	pop rax
 	neg rax
@@ -125,7 +118,7 @@ _a:
 	mov rax, [rsp]
 	cmp rax, 0
 	jg .jump5
-	lea rdi, [rel const8] ; 'non-positive loop bound'
+	lea rdi, [rel const7] ; 'non-positive loop bound'
 	call _fail_assertion
 .jump5:
 	; Initialize sum to 0
@@ -136,7 +129,7 @@ _a:
 	push rax
 .jump6: ; Begin body of loop
 	; Compute loop body
-	mov rax, [rel const9] ; True
+	mov rax, [rel const8] ; True
 	push rax
 	pop rax
 	cmp rax, 0
@@ -191,19 +184,19 @@ _d:
 	pop rax
 	cmp rax, 0
 	je .jump9
-	mov rax, [rel const11] ; 14.99
+	mov rax, [rel const10] ; 14.99
 	push rax
 	jmp .jump10
 .jump9:
 	; Allocating 8 bytes for the sum
 	sub rsp, 8
 	; Computing bound for 'i'
-	mov rax, [rel const12] ; 787
+	mov rax, [rel const11] ; 787
 	push rax
 	mov rax, [rsp]
 	cmp rax, 0
 	jg .jump11
-	lea rdi, [rel const8] ; 'non-positive loop bound'
+	lea rdi, [rel const7] ; 'non-positive loop bound'
 	call _fail_assertion
 .jump11:
 	; Initialize sum to 0
@@ -239,7 +232,7 @@ _d:
 	; Moving 8 bytes from rbp - 8 to rsp 
 		mov r10, [rbp - 8 + 0]
 		mov [rsp + 0], r10
-	mov rax, [rel const13] ; 48.76
+	mov rax, [rel const12] ; 48.76
 	push rax
 	movsd xmm0, [rsp]
 	add rsp, 8
@@ -256,7 +249,7 @@ _d:
 	sub rsp, 8
 	movsd [rsp], xmm0
 	sub rsp, 8 ; Add alignment
-	mov rax, [rel const14] ; 114
+	mov rax, [rel const13] ; 114
 	push rax
 	sub rsp, 8
 	; Moving 8 bytes from rbp - -16 to rsp 
@@ -268,7 +261,7 @@ _d:
 	setg al
 	and rax, 1
 	push rax
-	mov rax, [rel const9] ; True
+	mov rax, [rel const8] ; True
 	push rax
 	mov rdi, 16
 	call _jpl_alloc
@@ -281,7 +274,7 @@ _d:
 	push rax
 	mov rax, 2
 	push rax
-	mov rax, [rel const15] ; 44.78
+	mov rax, [rel const14] ; 44.78
 	push rax
 	movsd xmm0, [rsp]
 	add rsp, 8
@@ -300,7 +293,7 @@ _jpl_main:
 	mov rbp, rsp
 	push r12
 	mov r12, rbp ; end of jpl_main prelude
-	mov rax, [rel const9] ; True
+	mov rax, [rel const8] ; True
 	push rax
 	pop rax
 	xor rax, 1
@@ -308,7 +301,7 @@ _jpl_main:
 	pop rax
 	xor rax, 1
 	push rax
-	mov rax, [rel const10] ; False
+	mov rax, [rel const9] ; False
 	push rax
 	mov rdi, 8
 	sub rsp, 8 ; Add alignment

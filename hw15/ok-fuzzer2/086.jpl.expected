@@ -41,12 +41,11 @@ const13: dq 634
 const14: dq 275
 const15: db `negative array index`, 0
 const16: db `index too large`, 0
-const17: dq 0
-const18: dq 627
-const19: dq 499
-const20: dq 465
-const21: dq 72
-const22: dq 182
+const17: dq 627
+const18: dq 499
+const19: dq 465
+const20: dq 72
+const21: dq 182
 
 section .text
 c:
@@ -189,52 +188,11 @@ _c:
 		mov [rsp + 8], r10
 		mov r10, [rax + 0]
 		mov [rsp + 0], r10
-	sub rsp, 16
-	; Moving 16 bytes from rbp - -40 to rsp 
-		mov r10, [rbp - -40 + 8]
-		mov [rsp + 8], r10
-		mov r10, [rbp - -40 + 0]
-		mov [rsp + 0], r10
-	mov rax, [rel const17] ; False
-	push rax
-	pop rax
-	xor rax, 1
-	push rax
-	pop rax
-	cmp rax, 0
-	je .jump25
-	sub rsp, 24
-	; Moving 24 bytes from rbp - -16 to rsp 
-		mov r10, [rbp - -16 + 16]
-		mov [rsp + 16], r10
-		mov r10, [rbp - -16 + 8]
-		mov [rsp + 8], r10
-		mov r10, [rbp - -16 + 0]
-		mov [rsp + 0], r10
-	jmp .jump26
-.jump25:
-	sub rsp, 24
-	; Moving 24 bytes from rbp - -16 to rsp 
-		mov r10, [rbp - -16 + 16]
-		mov [rsp + 16], r10
-		mov r10, [rbp - -16 + 8]
-		mov [rsp + 8], r10
-		mov r10, [rbp - -16 + 0]
-		mov [rsp + 0], r10
-.jump26:
-	call _c
-	add rsp, 24
-	add rsp, 16
-	push rax
-	pop rax
-	add rsp, 24 ; Local variables
-	pop rbp
-	ret
 	sub rsp, 8
 	; Moving 8 bytes from rbp - -24 to rsp 
 		mov r10, [rbp - -24 + 0]
 		mov [rsp + 0], r10
-	mov rax, [rel const18] ; 627
+	mov rax, [rel const17] ; 627
 	push rax
 	pop rax
 	pop r10
@@ -580,7 +538,7 @@ imul rdi, [rsp + 0 + 0] ; multiply by (371 % (sum[a : 24, b : 655] 73))
 	; Moving 8 bytes from rbp - 24 to rsp 
 		mov r10, [rbp - 24 + 0]
 		mov [rsp + 0], r10
-	mov rax, [rel const19] ; 499
+	mov rax, [rel const18] ; 499
 	push rax
 	pop rax
 	pop r10
@@ -590,45 +548,45 @@ imul rdi, [rsp + 0 + 0] ; multiply by (371 % (sum[a : 24, b : 655] 73))
 	push rax
 	pop rax
 	cmp rax, 0
-	je .jump27
+	je .jump25
 	sub rsp, 8
 	; Moving 8 bytes from rbp - 24 to rsp 
 		mov r10, [rbp - 24 + 0]
 		mov [rsp + 0], r10
-	jmp .jump28
-.jump27:
-	mov rax, [rel const20] ; 465
+	jmp .jump26
+.jump25:
+	mov rax, [rel const19] ; 465
 	push rax
-.jump28:
+.jump26:
 	mov rax, [rsp]
 	cmp rax, 0
-	jg .jump29
+	jg .jump27
 	sub rsp, 8 ; Add alignment
 	lea rdi, [rel const1] ; 'non-positive loop bound'
 	call _fail_assertion
 	add rsp, 8 ; Remove alignment
-.jump29:
+.jump27:
 	; Computing bound for 'd'
-	mov rax, [rel const21] ; 72
+	mov rax, [rel const20] ; 72
 	push rax
 	mov rax, [rsp]
 	cmp rax, 0
-	jg .jump30
+	jg .jump28
 	lea rdi, [rel const1] ; 'non-positive loop bound'
 	call _fail_assertion
-.jump30:
+.jump28:
 	; Computing total size of heap memory to allocate
 	mov rdi, 8 ; sizeof int 
 	imul rdi, [rsp + 0 + 0] ; multiply by 72 
-	jno .jump31
+	jno .jump29
 	lea rdi, [rel const6] ; 'overflow computing array size'
 	call _fail_assertion
-.jump31:
+.jump29:
 	imul rdi, [rsp + 0 + 8] ; multiply by (if (499 > b) then b else 465) 
-	jno .jump32
+	jno .jump30
 	lea rdi, [rel const6] ; 'overflow computing array size'
 	call _fail_assertion
-.jump32:
+.jump30:
 	call _jpl_alloc ; Put pointer to heap space in RAX
 	mov [rsp + 16], rax ; Move to pre-allocated space
 	; Initialize 'e' to 0
@@ -637,9 +595,9 @@ imul rdi, [rsp + 0 + 0] ; multiply by (371 % (sum[a : 24, b : 655] 73))
 	; Initialize 'd' to 0
 	mov rax, 0
 	push rax
-.jump33: ; Begin body of loop
+.jump31: ; Begin body of loop
 	; Compute loop body
-	mov rax, [rel const22] ; 182
+	mov rax, [rel const21] ; 182
 	push rax
 	; Index to store in
 	mov rax, 0
@@ -659,13 +617,13 @@ imul rdi, [rsp + 0 + 0] ; multiply by (371 % (sum[a : 24, b : 655] 73))
 	; Compare e to its bound
 	mov rax, [rsp + 8]
 	cmp rax, [rsp + 24]
-	jl .jump33 ; If e < bound, next iter
+	jl .jump31 ; If e < bound, next iter
 	mov qword [rsp + 8], 0 ; e = 0
 	add qword [rsp + 0], 1 ; d++
 	; Compare d to its bound
 	mov rax, [rsp + 0]
 	cmp rax, [rsp + 16]
-	jl .jump33 ; If d < bound, next iter
+	jl .jump31 ; If d < bound, next iter
 	; End body of loop
 	; Free all loop variables
 	add rsp, 16

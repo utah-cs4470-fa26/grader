@@ -41,7 +41,6 @@ a : rgba
 fn m(n : l) : void {
   assert i, "o"
   let o = g
-  return k[e()][(if (h != 50.42) then [e(), 901, e()] else [e(), (- 991), (sum[p : e(), q : e(), r : 704] 142)])[(sum[p : (if false then 533 else g[c, 490, 758]), q : c, r : e()] (sum[s : p, t : q, u : e()] r))], c][(sum[p : (if (array[p : e(), q : e(), r : c] a)[(- c), (if i then e() else e()), (- e())] then (array[p : c] (- 422)) else [c, e(), (- e())])[e()], q : e()] j(a[(c * p)], (array[r : 770, s : 586] b)[647, (array[r : q] 952)[(- q)]])), (sum[p : (sum[p : c] (if ((if k then false else d) || (true && a)) then 779 else e())), q : ((array[p : (492 * c), q : (- 710)] p)[e(), (e() / c)] / (! i)[(- 886), (if (d != i) then (sum[p : c] e()) else c), (- 91.2)])] c)]
   let p = o
   assert a, "q"
 }

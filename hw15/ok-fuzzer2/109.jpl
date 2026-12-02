@@ -1,7 +1,6 @@
 let a = ((true == (! false)) && ((825 % 588) == 6))
 fn b() : bool {
   assert a, "c"
-  return a
   return (! (339 > 832))
 }
 

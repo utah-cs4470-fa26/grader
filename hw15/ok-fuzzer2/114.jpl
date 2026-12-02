@@ -3,7 +3,7 @@ show (array[a : 966] 90.01)[(- (- 938))]
 
 fn a(b[c, d] : bool[,]) : void {
   let e = 68.37
-  return a((array[f : c, g : c] b)[59, 102])
+  let xxx = a((array[f : c, g : c] b)[59, 102])
   return a((array[f : 207, g : c] b)[(- 66), 948])
 }
 

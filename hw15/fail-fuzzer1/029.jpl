@@ -38,7 +38,7 @@ fn r(s : int, t : void) : float {
 fn s(t[u, v, w] : float[,,]) : void[,] {
   let x = g
   let y = 9.61
-  return (array[z : w, A : e, B : p] (array[C : l, D : p] q()))[u, j, u]
+  let xxx = (array[z : w, A : e, B : p] (array[C : l, D : p] q()))[u, j, u]
   assert (if x then ((h((if true then t else t)[(sum[z : b, A : d, B : o] o), k, d], 70.87) >= r(942, (array[z : p, A : u] q())[c, k])) == (g && ((sum[z : d, A : (- 811), B : b] y) > (sum[z : b] 55.3)))) else x), "z"
   assert (if ((if m then i else a)[w, j, v] && (k < w)) then (array[z : w] (x && ((n != c) || g))) else (if ((array[z : e] w)[(sum[z : l, A : 913, B : c] p)] != c) then (array[z : o] true) else (if x then (array[z : w] true) else [i[d, u, u], (! x), (! x)])))[o], "z"
   return (array[z : p, A : w] [(array[B : (- p)] q())[k], s((if false then t else t))[o, (if (y < 16.14) then e else A)], (if x then s(t) else s(t))[(- z), (array[B : 317, C : p] e)[u, l]]][(if x then (sum[B : w] (if i[n, A, n] then p else n)) else A)])

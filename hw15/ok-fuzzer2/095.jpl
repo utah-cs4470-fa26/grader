@@ -1,11 +1,9 @@
 fn a(b[c, d] : float[,], e : float) : bool {
-  return a(b, 50.1)
   let f[g, h] = b
   return (e < b[h, d])
 }
 
 fn b() : float[] {
-  return b()
   let c[d] = b()
   return (if true then (array[e : 685] c) else (array[e : d] b()))[(- 12)]
 }
